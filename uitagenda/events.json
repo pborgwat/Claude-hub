@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T12:56:39.474Z",
+ "generated": "2026-11-28T20:54:01.829Z",
  "days": [
   "2026-11-28",
   "2026-11-29",
@@ -16,7 +16,7 @@
   },
   "Schuur": {
    "ok": true,
-   "count": 62
+   "count": 54
   },
   "Phil": {
    "ok": true,
@@ -162,15 +162,6 @@
    "soldOut": false
   },
   {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Fatherland",
-   "info": "film · Pawel Pawlikowski",
-   "date": "2026-11-28",
-   "time": "14:45",
-   "url": "https://www.schuur.nl/film/fatherland"
-  },
-  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "The Only Living Pickpocket in New York",
@@ -221,15 +212,6 @@
    "soldOut": false
   },
   {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Minotaur",
-   "info": "film",
-   "date": "2026-11-28",
-   "time": "16:30",
-   "url": "https://www.schuur.nl/film/minotaur"
-  },
-  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Fatherland",
@@ -238,15 +220,6 @@
    "time": "16:45",
    "url": "https://filmkoepel.nl/tickets/208833",
    "soldOut": false
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "The Year of the Ghost",
-   "info": "documentaire · Louis HotHotHot",
-   "date": "2026-11-28",
-   "time": "17:00",
-   "url": "https://www.schuur.nl/film/the-year-of-the-ghost"
   },
   {
    "venue": "Filmkoepel",
@@ -309,24 +282,6 @@
    "soldOut": false
   },
   {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Nagi Notes",
-   "info": "film · Koji Fukada",
-   "date": "2026-11-28",
-   "time": "19:00",
-   "url": "https://www.schuur.nl/film/nagi-notes"
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Fatherland",
-   "info": "film · Pawel Pawlikowski",
-   "date": "2026-11-28",
-   "time": "19:15",
-   "url": "https://www.schuur.nl/film/fatherland"
-  },
-  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "The Only Living Pickpocket in New York",
@@ -335,15 +290,6 @@
    "time": "19:15",
    "url": "https://filmkoepel.nl/tickets/208973",
    "soldOut": false
-  },
-  {
-   "venue": "Schuur",
-   "kind": "podium",
-   "title": "SHY",
-   "info": "theater · Collectief Blauwdruk / TAR",
-   "date": "2026-11-28",
-   "time": "20:00",
-   "url": "https://www.schuur.nl/theater/shy"
   },
   {
    "venue": "Filmkoepel",
@@ -376,15 +322,6 @@
    "soldOut": false
   },
   {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Minotaur",
-   "info": "film",
-   "date": "2026-11-28",
-   "time": "21:00",
-   "url": "https://www.schuur.nl/film/minotaur"
-  },
-  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Paper Tiger",
@@ -413,15 +350,6 @@
    "time": "21:15",
    "url": "https://filmkoepel.nl/tickets/208948",
    "soldOut": false
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Wild Horse Nine",
-   "info": "film · Martin McDonagh",
-   "date": "2026-11-28",
-   "time": "21:15",
-   "url": "https://www.schuur.nl/film/wild-horse-nine"
   },
   {
    "venue": "Pathé",
