@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T03:01:33.855Z",
+ "generated": "2026-11-29T13:19:33.929Z",
  "days": [
   "2026-11-29",
   "2026-11-30",
@@ -16,7 +16,7 @@
   },
   "Schuur": {
    "ok": true,
-   "count": 55
+   "count": 51
   },
   "Phil": {
    "ok": true,
@@ -24,7 +24,7 @@
   },
   "Patronaat": {
    "ok": true,
-   "count": 14
+   "count": 0
   },
   "Pathé": {
    "ok": true,
@@ -40,24 +40,6 @@
    "date": "2026-11-29",
    "time": "10:00",
    "url": "https://www.filmladder.nl/kaartjes/1229059323"
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Taartrovers Cinemini",
-   "info": "film",
-   "date": "2026-11-29",
-   "time": "10:30",
-   "url": "https://www.schuur.nl/film/cinemini"
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "A Little Gray Wolf Will Come",
-   "info": "documentaire · Zhanna Agalakova",
-   "date": "2026-11-29",
-   "time": "11:00",
-   "url": "https://www.schuur.nl/film/a-little-gray-wolf-will-come"
   },
   {
    "venue": "Filmkoepel",
@@ -118,24 +100,6 @@
    "time": "11:45",
    "url": "https://filmkoepel.nl/tickets/209047",
    "soldOut": false
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Coyote vs. Acme",
-   "info": "familiefilm · Dave Green",
-   "date": "2026-11-29",
-   "time": "12:10",
-   "url": "https://www.schuur.nl/film/coyote-vs-acme"
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Fatherland",
-   "info": "film · Pawel Pawlikowski",
-   "date": "2026-11-29",
-   "time": "13:15",
-   "url": "https://www.schuur.nl/film/fatherland"
   },
   {
    "venue": "Filmkoepel",
@@ -388,36 +352,6 @@
    "date": "2026-11-29",
    "time": "19:30",
    "url": "https://www.schuur.nl/theater/de-vrolijkheid-presenteert-theatergroep-nieuwe-grond"
-  },
-  {
-   "venue": "Patronaat",
-   "kind": "podium",
-   "title": "SBP4",
-   "info": "pop · Stage 2 · \"Samoe Bolshoe Prostoe Chislo\" keert terug naar Haarlem!",
-   "date": "2026-11-29",
-   "time": "20:00",
-   "url": "https://patronaat.nl/event/sbp4-29-11-26/",
-   "soldOut": false
-  },
-  {
-   "venue": "Patronaat",
-   "kind": "podium",
-   "title": "She Past Away + Haunt Me",
-   "info": "indie, rock · Stage 1 · Een van de meest toonaangevende dark wave- en post-punkacts van dit moment",
-   "date": "2026-11-29",
-   "time": "20:00",
-   "url": "https://patronaat.nl/event/she-past-away-29-11-26/",
-   "soldOut": false
-  },
-  {
-   "venue": "Patronaat",
-   "kind": "podium",
-   "title": "Sugar Spine + Braces",
-   "info": "loud · Stage 3 · Metallic hardcore van eigen bodem",
-   "date": "2026-11-29",
-   "time": "20:15",
-   "url": "https://patronaat.nl/event/sugar-spine-29-11-26/",
-   "soldOut": false
   },
   {
    "venue": "Filmkoepel",
@@ -1224,16 +1158,6 @@
    "soldOut": false
   },
   {
-   "venue": "Patronaat",
-   "kind": "podium",
-   "title": "Sina Bathaie – White Lotus World Tour | Back Together",
-   "info": "indie, pop · Stage 1 · Een hedendaagse blik op traditionele Iraanse muziek",
-   "date": "2026-12-01",
-   "time": "20:00",
-   "url": "https://patronaat.nl/event/sina-bathaie-01-12-26/",
-   "soldOut": false
-  },
-  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "De Notenkraker",
@@ -1593,16 +1517,6 @@
    "url": "https://www.schuur.nl/film/nagi-notes"
   },
   {
-   "venue": "Patronaat",
-   "kind": "podium",
-   "title": "Terror + Bane + Start Today + Peace of Mind",
-   "info": "loud · Stage 1 · OG vs. New Hardcore",
-   "date": "2026-12-02",
-   "time": "19:00",
-   "url": "https://patronaat.nl/event/terror-02-12-26/",
-   "soldOut": false
-  },
-  {
    "venue": "Schuur",
    "kind": "film",
    "title": "Fatherland",
@@ -1737,26 +1651,6 @@
    "soldOut": false
   },
   {
-   "venue": "Patronaat",
-   "kind": "podium",
-   "title": "Jimmy Carr • PHIL",
-   "info": "comedy / spoken word · PHIL · Laughs Funny",
-   "date": "2026-12-03",
-   "time": "19:00",
-   "url": "https://patronaat.nl/event/jimmy-car-phil-03-12-26/",
-   "soldOut": true
-  },
-  {
-   "venue": "Patronaat",
-   "kind": "podium",
-   "title": "Ghostface Killah + YaH Sin",
-   "info": "hiphop · Stage 1 · Van Shaolin naar Patronaat, Wu-Tang legende live op het podium",
-   "date": "2026-12-03",
-   "time": "20:00",
-   "url": "https://patronaat.nl/event/ghostface-killah-support-03-12-26/",
-   "soldOut": false
-  },
-  {
    "venue": "Schuur",
    "kind": "podium",
    "title": "Silence of the dogs",
@@ -1766,16 +1660,6 @@
    "url": "https://www.schuur.nl/theater/silence-of-the-dogs"
   },
   {
-   "venue": "Patronaat",
-   "kind": "podium",
-   "title": "Waterfront + Bonno Getz",
-   "info": "indie, rock · Stage 3 · Voorlopig laatste show van Haarlemse talenten!",
-   "date": "2026-12-03",
-   "time": "20:00",
-   "url": "https://patronaat.nl/event/waterfront-bonno-getz-03-12-26/",
-   "soldOut": false
-  },
-  {
    "venue": "Schuur",
    "kind": "film",
    "title": "Fjord",
@@ -1783,46 +1667,6 @@
    "date": "2026-12-03",
    "time": "20:45",
    "url": "https://www.schuur.nl/film/fjord"
-  },
-  {
-   "venue": "Patronaat",
-   "kind": "podium",
-   "title": "Jimmy Carr • PHIL (21:30)",
-   "info": "comedy / spoken word · PHIL · Laughs Funny",
-   "date": "2026-12-03",
-   "time": "21:30",
-   "url": "https://patronaat.nl/event/jimmy-carr-phil-2100-03-12-26/",
-   "soldOut": false
-  },
-  {
-   "venue": "Patronaat",
-   "kind": "podium",
-   "title": "De Baron + Spoet",
-   "info": "indie, rock · Stage 2 · Een explosieve muzikale trip vol energie, zelfspot en hoop",
-   "date": "2026-12-04",
-   "time": "20:00",
-   "url": "https://patronaat.nl/event/de-baron-support-04-12-26/",
-   "soldOut": false
-  },
-  {
-   "venue": "Patronaat",
-   "kind": "podium",
-   "title": "Jack and the Weatherman + Neon Dreams",
-   "info": "pop, singer-songwriter · Stage 1 · Een internationale folk-popband uit Nederland",
-   "date": "2026-12-04",
-   "time": "20:00",
-   "url": "https://patronaat.nl/event/jack-and-the-weatherman-support-04-12-26/",
-   "soldOut": false
-  },
-  {
-   "venue": "Patronaat",
-   "kind": "podium",
-   "title": "Nieuwe Oogst: ILA + RubinCarter",
-   "info": "indie, nieuwe oogst, pop · Stage 3 · Ontdek dé popmuzikanten van de toekomst live!",
-   "date": "2026-12-04",
-   "time": "20:00",
-   "url": "https://patronaat.nl/event/nieuwe-oogst-ila-rubincarter-04-12-26/",
-   "soldOut": false
   },
   {
    "venue": "Schuur",
@@ -1841,26 +1685,6 @@
    "date": "2026-12-04",
    "time": "20:30",
    "url": "https://www.schuur.nl/theater/the-drama"
-  },
-  {
-   "venue": "Patronaat",
-   "kind": "podium",
-   "title": "Novulent + Softcult",
-   "info": "indie, loud · Stage 2 · Shoegaze, emo, darkwave, indie en nu metal komen samen",
-   "date": "2026-12-05",
-   "time": "20:00",
-   "url": "https://patronaat.nl/event/novulent-05-12-26/",
-   "soldOut": false
-  },
-  {
-   "venue": "Patronaat",
-   "kind": "podium",
-   "title": "Ryan Leslie",
-   "info": "funk / soul / jazz, hiphop · Stage 1 · Exclusieve NL-show van de man achter talloze R&B-hits",
-   "date": "2026-12-05",
-   "time": "20:30",
-   "url": "https://patronaat.nl/event/ryan-leslie-05-12-26/",
-   "soldOut": false
   },
   {
    "venue": "Schuur",
