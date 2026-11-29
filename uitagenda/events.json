@@ -1,22 +1,22 @@
 {
- "generated": "2026-11-28T20:54:01.829Z",
+ "generated": "2026-11-29T03:01:33.855Z",
  "days": [
-  "2026-11-28",
   "2026-11-29",
   "2026-11-30",
   "2026-12-01",
   "2026-12-02",
   "2026-12-03",
-  "2026-12-04"
+  "2026-12-04",
+  "2026-12-05"
  ],
  "status": {
   "Filmkoepel": {
    "ok": true,
-   "count": 144
+   "count": 114
   },
   "Schuur": {
    "ok": true,
-   "count": 54
+   "count": 55
   },
   "Phil": {
    "ok": true,
@@ -24,333 +24,14 @@
   },
   "Patronaat": {
    "ok": true,
-   "count": 13
+   "count": 14
   },
   "Pathé": {
    "ok": true,
-   "count": 7
+   "count": 6
   }
  },
  "events": [
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Youri",
-   "info": "Sander Burger · Zaal 2",
-   "date": "2026-11-28",
-   "time": "11:00",
-   "url": "https://filmkoepel.nl/tickets/208852",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Club Kid",
-   "info": "Jordan Firstman · Zaal 6",
-   "date": "2026-11-28",
-   "time": "11:15",
-   "url": "https://filmkoepel.nl/tickets/208989",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Donnie Darko",
-   "info": "Richard Kelly · Zaal 4",
-   "date": "2026-11-28",
-   "time": "11:15",
-   "url": "https://filmkoepel.nl/tickets/209051",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Fatherland",
-   "info": "Pawel Pawlikowski · Zaal 1",
-   "date": "2026-11-28",
-   "time": "11:30",
-   "url": "https://filmkoepel.nl/tickets/208819",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Wicker",
-   "info": "Alex Huston Fischer, Eleanor Wilson · Zaal 3",
-   "date": "2026-11-28",
-   "time": "11:30",
-   "url": "https://filmkoepel.nl/tickets/208888",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Minotaur",
-   "info": "Andrey Zvyagintsev · Zaal 5",
-   "date": "2026-11-28",
-   "time": "11:45",
-   "url": "https://filmkoepel.nl/tickets/209046",
-   "soldOut": false
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
-   "info": "",
-   "date": "2026-11-28",
-   "time": "12:00",
-   "url": "https://www.filmladder.nl/kaartjes/1229059322"
-  },
-  {
-   "venue": "Patronaat",
-   "kind": "podium",
-   "title": "NOODUITGANG DAY RAVE",
-   "info": "nachtleven · Stage 1 · Een day rave vol energie en pure beleving",
-   "date": "2026-11-28",
-   "time": "13:00",
-   "url": "https://patronaat.nl/event/nooduitgang-day-rave-28-11-26-2/",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Queen At Sea",
-   "info": "Lance Hammer · Zaal 2",
-   "date": "2026-11-28",
-   "time": "13:20",
-   "url": "https://filmkoepel.nl/tickets/208859",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "info": "Francis Lawrence · Zaal 1",
-   "date": "2026-11-28",
-   "time": "13:30",
-   "url": "https://filmkoepel.nl/tickets/208826",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Disney’s Hexed (NL)",
-   "info": "Jason Hand, Fawn Veerasunthorn · Zaal 4",
-   "date": "2026-11-28",
-   "time": "13:45",
-   "url": "https://filmkoepel.nl/tickets/208931",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Forêt ivre",
-   "info": "Manon Coubia · Zaal 3",
-   "date": "2026-11-28",
-   "time": "13:45",
-   "url": "https://filmkoepel.nl/tickets/208895",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Coyote vs. Acme (OV)",
-   "info": "Dave Green · Zaal 6",
-   "date": "2026-11-28",
-   "time": "14:00",
-   "url": "https://filmkoepel.nl/tickets/208996",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "The Only Living Pickpocket in New York",
-   "info": "Noah Segan · Zaal 5",
-   "date": "2026-11-28",
-   "time": "15:00",
-   "url": "https://filmkoepel.nl/tickets/208959",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Laatbloeier",
-   "info": "Jelle de Jonge · Zaal 2",
-   "date": "2026-11-28",
-   "time": "16:00",
-   "url": "https://filmkoepel.nl/tickets/208866",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Paper Tiger",
-   "info": "James Gray · Zaal 3",
-   "date": "2026-11-28",
-   "time": "16:00",
-   "url": "https://filmkoepel.nl/tickets/208902",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "The Cycle of Love",
-   "info": "Orlando von Einsiedel · Zaal 6",
-   "date": "2026-11-28",
-   "time": "16:15",
-   "url": "https://filmkoepel.nl/tickets/209000",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Wild Horse Nine",
-   "info": "Martin McDonagh · Zaal 4",
-   "date": "2026-11-28",
-   "time": "16:15",
-   "url": "https://filmkoepel.nl/tickets/208936",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Fatherland",
-   "info": "Pawel Pawlikowski · Zaal 1",
-   "date": "2026-11-28",
-   "time": "16:45",
-   "url": "https://filmkoepel.nl/tickets/208833",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Time and Water",
-   "info": "Sara Dosa · Zaal 5",
-   "date": "2026-11-28",
-   "time": "17:00",
-   "url": "https://filmkoepel.nl/tickets/208966",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "George Michael – The Faith Tour",
-   "info": "David Austin, Andrew Morahan · Zaal 2",
-   "date": "2026-11-28",
-   "time": "18:30",
-   "url": "https://filmkoepel.nl/tickets/208872",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "The Cycle of Love",
-   "info": "Orlando von Einsiedel · Zaal 6",
-   "date": "2026-11-28",
-   "time": "18:30",
-   "url": "https://filmkoepel.nl/tickets/209007",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Heysel 85",
-   "info": "Teodora Anna Mihai · Zaal 3",
-   "date": "2026-11-28",
-   "time": "18:45",
-   "url": "https://filmkoepel.nl/tickets/209329",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Wild Horse Nine",
-   "info": "Martin McDonagh · Zaal 4",
-   "date": "2026-11-28",
-   "time": "18:45",
-   "url": "https://filmkoepel.nl/tickets/208943",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Fatherland",
-   "info": "Pawel Pawlikowski · Zaal 1",
-   "date": "2026-11-28",
-   "time": "18:50",
-   "url": "https://filmkoepel.nl/tickets/208845",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "The Only Living Pickpocket in New York",
-   "info": "Noah Segan · Zaal 5",
-   "date": "2026-11-28",
-   "time": "19:15",
-   "url": "https://filmkoepel.nl/tickets/208973",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Club Kid",
-   "info": "Jordan Firstman · Zaal 6",
-   "date": "2026-11-28",
-   "time": "20:45",
-   "url": "https://filmkoepel.nl/tickets/209014",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "info": "Francis Lawrence · Zaal 1",
-   "date": "2026-11-28",
-   "time": "20:50",
-   "url": "https://filmkoepel.nl/tickets/208839",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Minotaur",
-   "info": "Andrey Zvyagintsev · Zaal 2",
-   "date": "2026-11-28",
-   "time": "21:00",
-   "url": "https://filmkoepel.nl/tickets/208880",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Paper Tiger",
-   "info": "James Gray · Zaal 3",
-   "date": "2026-11-28",
-   "time": "21:00",
-   "url": "https://filmkoepel.nl/tickets/208909",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "I Play Rocky",
-   "info": "Peter Farrelly · Zaal 5",
-   "date": "2026-11-28",
-   "time": "21:15",
-   "url": "https://filmkoepel.nl/tickets/208981",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Wild Horse Nine",
-   "info": "Martin McDonagh · Zaal 4",
-   "date": "2026-11-28",
-   "time": "21:15",
-   "url": "https://filmkoepel.nl/tickets/208948",
-   "soldOut": false
-  },
   {
    "venue": "Pathé",
    "kind": "film",
@@ -2158,6 +1839,35 @@
    "title": "The Drama",
    "info": "theater · Theater Oostpool",
    "date": "2026-12-04",
+   "time": "20:30",
+   "url": "https://www.schuur.nl/theater/the-drama"
+  },
+  {
+   "venue": "Patronaat",
+   "kind": "podium",
+   "title": "Novulent + Softcult",
+   "info": "indie, loud · Stage 2 · Shoegaze, emo, darkwave, indie en nu metal komen samen",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "https://patronaat.nl/event/novulent-05-12-26/",
+   "soldOut": false
+  },
+  {
+   "venue": "Patronaat",
+   "kind": "podium",
+   "title": "Ryan Leslie",
+   "info": "funk / soul / jazz, hiphop · Stage 1 · Exclusieve NL-show van de man achter talloze R&B-hits",
+   "date": "2026-12-05",
+   "time": "20:30",
+   "url": "https://patronaat.nl/event/ryan-leslie-05-12-26/",
+   "soldOut": false
+  },
+  {
+   "venue": "Schuur",
+   "kind": "podium",
+   "title": "The Drama",
+   "info": "theater · Theater Oostpool",
+   "date": "2026-12-05",
    "time": "20:30",
    "url": "https://www.schuur.nl/theater/the-drama"
   }
