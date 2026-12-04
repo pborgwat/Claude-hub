@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T07:08:47.533Z",
+ "generated": "2026-12-04T15:54:57.657Z",
  "days": [
   "2026-12-04",
   "2026-12-05",
@@ -16,7 +16,7 @@
   },
   "Schuur": {
    "ok": true,
-   "count": 63
+   "count": 62
   },
   "Phil": {
    "ok": true,
@@ -28,7 +28,7 @@
   },
   "Pathé": {
    "ok": true,
-   "count": 242
+   "count": 237
   }
  },
  "events": [
@@ -140,29 +140,11 @@
   {
    "venue": "Pathé",
    "kind": "film",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "info": "2D",
-   "date": "2026-12-04",
-   "time": "12:35",
-   "url": "https://www.filmladder.nl/kaartjes/1229708726"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
    "title": "De Club van Sinterklaas film: Paniek in het Pietendorp",
    "info": "",
    "date": "2026-12-04",
    "time": "12:50",
    "url": "https://www.filmladder.nl/kaartjes/1229708890"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Meet the Parents: Focker-In-Law",
-   "info": "",
-   "date": "2026-12-04",
-   "time": "13:00",
-   "url": "https://www.filmladder.nl/kaartjes/1229708701"
   },
   {
    "venue": "Filmkoepel",
@@ -254,15 +236,6 @@
   {
    "venue": "Pathé",
    "kind": "film",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "info": "2D",
-   "date": "2026-12-04",
-   "time": "14:30",
-   "url": "https://www.filmladder.nl/kaartjes/1229708727"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
    "title": "De Club van Sinterklaas film: Paniek in het Pietendorp",
    "info": "",
    "date": "2026-12-04",
@@ -277,15 +250,6 @@
    "date": "2026-12-04",
    "time": "15:10",
    "url": "https://www.filmladder.nl/kaartjes/1229708899"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Disney’s Hexed (NL)",
-   "info": "Disney's Hexed (NL) 2D",
-   "date": "2026-12-04",
-   "time": "15:10",
-   "url": "https://www.filmladder.nl/kaartjes/1229708859"
   },
   {
    "venue": "Pathé",
@@ -329,15 +293,6 @@
   {
    "venue": "Pathé",
    "kind": "film",
-   "title": "The Cat in the Hat (NL)",
-   "info": "2D",
-   "date": "2026-12-04",
-   "time": "15:45",
-   "url": "https://www.filmladder.nl/kaartjes/1229708690"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
    "title": "Juf Braaksel en het Meesterbrein",
    "info": "",
    "date": "2026-12-04",
@@ -363,15 +318,6 @@
    "time": "16:15",
    "url": "https://filmkoepel.nl/tickets/209673",
    "soldOut": false
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Fjord",
-   "info": "film · Christian Mungiu",
-   "date": "2026-12-04",
-   "time": "16:20",
-   "url": "https://www.schuur.nl/film/fjord"
   },
   {
    "venue": "Filmkoepel",
