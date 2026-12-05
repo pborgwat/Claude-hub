@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T23:13:36.576Z",
+ "generated": "2026-12-05T13:17:22.659Z",
  "days": [
   "2026-12-05",
   "2026-12-06",
@@ -16,7 +16,7 @@
   },
   "Schuur": {
    "ok": true,
-   "count": 57
+   "count": 53
   },
   "Phil": {
    "ok": true,
@@ -28,7 +28,7 @@
   },
   "Pathé": {
    "ok": true,
-   "count": 202
+   "count": 197
   }
  },
  "events": [
@@ -62,15 +62,6 @@
   {
    "venue": "Pathé",
    "kind": "film",
-   "title": "The Cat in the Hat (NL)",
-   "info": "2D",
-   "date": "2026-12-05",
-   "time": "10:00",
-   "url": "https://www.filmladder.nl/kaartjes/1229738042"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
    "title": "The Lord of the Rings: The Fellowship of the Ring",
    "info": "",
    "date": "2026-12-05",
@@ -87,24 +78,6 @@
    "url": "https://www.filmladder.nl/kaartjes/1229708892"
   },
   {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Disney’s Hexed (NL)",
-   "info": "Disney's Hexed (NL) 2D",
-   "date": "2026-12-05",
-   "time": "10:30",
-   "url": "https://www.filmladder.nl/kaartjes/1229708860"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "info": "2D",
-   "date": "2026-12-05",
-   "time": "10:45",
-   "url": "https://www.filmladder.nl/kaartjes/1229708731"
-  },
-  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Fatherland",
@@ -113,15 +86,6 @@
    "time": "11:00",
    "url": "https://filmkoepel.nl/tickets/209518",
    "soldOut": false
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Fatherland",
-   "info": "film · Pawel Pawlikowski",
-   "date": "2026-12-05",
-   "time": "11:00",
-   "url": "https://www.schuur.nl/film/fatherland"
   },
   {
    "venue": "Filmkoepel",
@@ -151,15 +115,6 @@
    "date": "2026-12-05",
    "time": "11:10",
    "url": "https://www.filmladder.nl/kaartjes/1229708881"
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Nagi Notes",
-   "info": "film · Koji Fukada",
-   "date": "2026-12-05",
-   "time": "11:15",
-   "url": "https://www.schuur.nl/film/nagi-notes"
   },
   {
    "venue": "Filmkoepel",
@@ -212,38 +167,11 @@
   {
    "venue": "Pathé",
    "kind": "film",
-   "title": "Meet the Parents: Focker-In-Law",
-   "info": "",
-   "date": "2026-12-05",
-   "time": "12:30",
-   "url": "https://www.filmladder.nl/kaartjes/1229708705"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
    "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
    "info": "",
    "date": "2026-12-05",
    "time": "12:40",
    "url": "https://www.filmladder.nl/kaartjes/1229708924"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Disney’s Hexed (NL)",
-   "info": "Disney's Hexed (NL) 3D",
-   "date": "2026-12-05",
-   "time": "13:00",
-   "url": "https://www.filmladder.nl/kaartjes/1229708861"
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Whispers in May",
-   "info": "documentaire · Dongnan Chen",
-   "date": "2026-12-05",
-   "time": "13:00",
-   "url": "https://www.schuur.nl/film/whispers-in-may"
   },
   {
    "venue": "Filmkoepel",
@@ -273,15 +201,6 @@
    "time": "13:15",
    "url": "https://filmkoepel.nl/tickets/209596",
    "soldOut": false
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Minotaur",
-   "info": "film",
-   "date": "2026-12-05",
-   "time": "13:30",
-   "url": "https://www.schuur.nl/film/minotaur"
   },
   {
    "venue": "Filmkoepel",
@@ -3875,7 +3794,7 @@
    "date": "2026-12-10",
    "time": "19:30",
    "url": "https://filmkoepel.nl/tickets/208039",
-   "soldOut": true
+   "soldOut": false
   },
   {
    "venue": "Schuur",
