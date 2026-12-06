@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T03:13:21.145Z",
+ "generated": "2026-12-06T13:24:43.477Z",
  "days": [
   "2026-12-06",
   "2026-12-07",
@@ -16,7 +16,7 @@
   },
   "Schuur": {
    "ok": true,
-   "count": 48
+   "count": 44
   },
   "Phil": {
    "ok": true,
@@ -28,37 +28,10 @@
   },
   "Pathé": {
    "ok": true,
-   "count": 160
+   "count": 153
   }
  },
  "events": [
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Disney’s Hexed (NL)",
-   "info": "Disney's Hexed (NL) 2D",
-   "date": "2026-12-06",
-   "time": "09:30",
-   "url": "https://www.filmladder.nl/kaartjes/1229708863"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Disney’s Hexed (OV)",
-   "info": "Disney's Hexed (OV) 2D",
-   "date": "2026-12-06",
-   "time": "09:30",
-   "url": "https://www.filmladder.nl/kaartjes/1229708911"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "info": "2D",
-   "date": "2026-12-06",
-   "time": "09:30",
-   "url": "https://www.filmladder.nl/kaartjes/1229708735"
-  },
   {
    "venue": "Pathé",
    "kind": "film",
@@ -94,33 +67,6 @@
    "date": "2026-12-06",
    "time": "10:30",
    "url": "https://www.filmladder.nl/kaartjes/1229708925"
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Taartrovers Cinemini",
-   "info": "film",
-   "date": "2026-12-06",
-   "time": "10:30",
-   "url": "https://www.schuur.nl/film/cinemini"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "The Cat in the Hat (NL)",
-   "info": "2D",
-   "date": "2026-12-06",
-   "time": "10:30",
-   "url": "https://www.filmladder.nl/kaartjes/1229708692"
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Amélie",
-   "info": "klassieker · Jean-Pierre Jeunet",
-   "date": "2026-12-06",
-   "time": "11:00",
-   "url": "https://www.schuur.nl/film/amélie"
   },
   {
    "venue": "Filmkoepel",
@@ -203,24 +149,6 @@
   {
    "venue": "Pathé",
    "kind": "film",
-   "title": "Disney’s Hexed (NL)",
-   "info": "Disney's Hexed (NL) 2D",
-   "date": "2026-12-06",
-   "time": "12:00",
-   "url": "https://www.filmladder.nl/kaartjes/1229708864"
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Fatherland",
-   "info": "film · Pawel Pawlikowski",
-   "date": "2026-12-06",
-   "time": "12:10",
-   "url": "https://www.schuur.nl/film/fatherland"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
    "title": "Juf Braaksel en het Meesterbrein",
    "info": "",
    "date": "2026-12-06",
@@ -246,15 +174,6 @@
    "url": "https://www.filmladder.nl/kaartjes/1229708880"
   },
   {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "info": "2D",
-   "date": "2026-12-06",
-   "time": "13:00",
-   "url": "https://www.filmladder.nl/kaartjes/1229708736"
-  },
-  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Wild Horse Nine",
@@ -265,15 +184,6 @@
    "soldOut": false
   },
   {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Disney’s Hexed (OV)",
-   "info": "Disney's Hexed (OV) 2D",
-   "date": "2026-12-06",
-   "time": "13:10",
-   "url": "https://www.filmladder.nl/kaartjes/1229708912"
-  },
-  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "The Cat in the Hat (NL)",
@@ -282,15 +192,6 @@
    "time": "13:15",
    "url": "https://filmkoepel.nl/tickets/209597",
    "soldOut": false
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Fjord",
-   "info": "film · Christian Mungiu",
-   "date": "2026-12-06",
-   "time": "13:25",
-   "url": "https://www.schuur.nl/film/fjord"
   },
   {
    "venue": "Filmkoepel",
@@ -667,7 +568,7 @@
    "date": "2026-12-06",
    "time": "19:15",
    "url": "https://filmkoepel.nl/tickets/206090",
-   "soldOut": true
+   "soldOut": false
   },
   {
    "venue": "Pathé",
