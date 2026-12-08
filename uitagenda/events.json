@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T04:59:40.679Z",
+ "generated": "2026-12-08T19:29:43.128Z",
  "days": [
   "2026-12-08",
   "2026-12-09",
@@ -16,7 +16,7 @@
   },
   "Schuur": {
    "ok": true,
-   "count": 81
+   "count": 72
   },
   "Phil": {
    "ok": true,
@@ -28,7 +28,7 @@
   },
   "Pathé": {
    "ok": true,
-   "count": 271
+   "count": 246
   }
  },
  "events": [
@@ -53,33 +53,6 @@
    "soldOut": false
   },
   {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Juf Braaksel en het Meesterbrein",
-   "info": "",
-   "date": "2026-12-08",
-   "time": "11:00",
-   "url": "https://www.filmladder.nl/kaartjes/1229708809"
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "The Year of the Ghost",
-   "info": "documentaire · Louis HotHotHot",
-   "date": "2026-12-08",
-   "time": "11:00",
-   "url": "https://www.schuur.nl/film/the-year-of-the-ghost"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Violent Night 2",
-   "info": "",
-   "date": "2026-12-08",
-   "time": "11:00",
-   "url": "https://www.filmladder.nl/kaartjes/1229708789"
-  },
-  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Wicker",
@@ -88,33 +61,6 @@
    "time": "11:00",
    "url": "https://filmkoepel.nl/tickets/209592",
    "soldOut": false
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Wild Horse Nine",
-   "info": "",
-   "date": "2026-12-08",
-   "time": "11:10",
-   "url": "https://www.filmladder.nl/kaartjes/1229708844"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
-   "info": "",
-   "date": "2026-12-08",
-   "time": "11:15",
-   "url": "https://www.filmladder.nl/kaartjes/1229708928"
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Nagi Notes",
-   "info": "film · Koji Fukada",
-   "date": "2026-12-08",
-   "time": "11:15",
-   "url": "https://www.schuur.nl/film/nagi-notes"
   },
   {
    "venue": "Filmkoepel",
@@ -127,15 +73,6 @@
    "soldOut": false
   },
   {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Verity",
-   "info": "",
-   "date": "2026-12-08",
-   "time": "11:20",
-   "url": "https://www.filmladder.nl/kaartjes/1229708798"
-  },
-  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Forêt ivre",
@@ -144,15 +81,6 @@
    "time": "11:30",
    "url": "https://filmkoepel.nl/tickets/209557",
    "soldOut": false
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "info": "2D",
-   "date": "2026-12-08",
-   "time": "11:30",
-   "url": "https://www.filmladder.nl/kaartjes/1229708744"
   },
   {
    "venue": "Filmkoepel",
@@ -165,42 +93,6 @@
    "soldOut": false
   },
   {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Meet the Parents: Focker-In-Law",
-   "info": "",
-   "date": "2026-12-08",
-   "time": "12:10",
-   "url": "https://www.filmladder.nl/kaartjes/1229708715"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "I Play Rocky",
-   "info": "",
-   "date": "2026-12-08",
-   "time": "12:45",
-   "url": "https://www.filmladder.nl/kaartjes/1229708937"
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Fatherland",
-   "info": "film · Pawel Pawlikowski",
-   "date": "2026-12-08",
-   "time": "13:00",
-   "url": "https://www.schuur.nl/film/fatherland"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Violent Night 2",
-   "info": "",
-   "date": "2026-12-08",
-   "time": "13:00",
-   "url": "https://www.filmladder.nl/kaartjes/1229708790"
-  },
-  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Wild Horse Nine",
@@ -211,24 +103,6 @@
    "soldOut": false
   },
   {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Minotaur",
-   "info": "film · Andrey Zvyagintsev",
-   "date": "2026-12-08",
-   "time": "13:30",
-   "url": "https://www.schuur.nl/film/minotaur"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Sense and Sensibility",
-   "info": "",
-   "date": "2026-12-08",
-   "time": "13:30",
-   "url": "https://www.filmladder.nl/kaartjes/1228652188"
-  },
-  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "The Cycle of Love",
@@ -237,15 +111,6 @@
    "time": "13:30",
    "url": "https://filmkoepel.nl/tickets/209595",
    "soldOut": false
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Ebenezer",
-   "info": "",
-   "date": "2026-12-08",
-   "time": "13:45",
-   "url": "https://www.filmladder.nl/kaartjes/1229708774"
   },
   {
    "venue": "Filmkoepel",
@@ -278,15 +143,6 @@
    "soldOut": false
   },
   {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Disney’s Hexed (OV)",
-   "info": "Disney's Hexed (OV) 2D",
-   "date": "2026-12-08",
-   "time": "14:00",
-   "url": "https://www.filmladder.nl/kaartjes/1229708916"
-  },
-  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Laatbloeier",
@@ -297,42 +153,6 @@
    "soldOut": false
   },
   {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "The Cat in the Hat (OV)",
-   "info": "",
-   "date": "2026-12-08",
-   "time": "14:40",
-   "url": "https://www.filmladder.nl/kaartjes/1229708877"
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Whispers in May",
-   "info": "documentaire · Dongnan Chen",
-   "date": "2026-12-08",
-   "time": "14:45",
-   "url": "https://www.schuur.nl/film/whispers-in-may"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "info": "2D",
-   "date": "2026-12-08",
-   "time": "15:00",
-   "url": "https://www.filmladder.nl/kaartjes/1229708745"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Meet the Parents: Focker-In-Law",
-   "info": "",
-   "date": "2026-12-08",
-   "time": "15:30",
-   "url": "https://www.filmladder.nl/kaartjes/1229708716"
-  },
-  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Minotaur",
@@ -341,15 +161,6 @@
    "time": "15:30",
    "url": "https://filmkoepel.nl/tickets/209542",
    "soldOut": false
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "The Cat in the Hat (NL)",
-   "info": "2D",
-   "date": "2026-12-08",
-   "time": "15:30",
-   "url": "https://www.filmladder.nl/kaartjes/1229708695"
   },
   {
    "venue": "Filmkoepel",
@@ -381,15 +192,6 @@
    "url": "https://www.filmladder.nl/kaartjes/1229708831"
   },
   {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Fjord",
-   "info": "film · Christian Mungiu",
-   "date": "2026-12-08",
-   "time": "16:10",
-   "url": "https://www.schuur.nl/film/fjord"
-  },
-  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Paper Tiger",
@@ -410,33 +212,6 @@
    "soldOut": false
   },
   {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Disney’s Hexed (NL)",
-   "info": "Disney's Hexed (NL) 2D",
-   "date": "2026-12-08",
-   "time": "16:20",
-   "url": "https://www.filmladder.nl/kaartjes/1229708867"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Carnaval",
-   "info": "",
-   "date": "2026-12-08",
-   "time": "16:30",
-   "url": "https://www.filmladder.nl/kaartjes/1229708837"
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "A Little Gray Wolf Will Come",
-   "info": "documentaire · Zhanna Agalakova",
-   "date": "2026-12-08",
-   "time": "16:45",
-   "url": "https://www.schuur.nl/film/a-little-gray-wolf-will-come"
-  },
-  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Time and Water",
@@ -445,42 +220,6 @@
    "time": "16:45",
    "url": "https://filmkoepel.nl/tickets/209640",
    "soldOut": false
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "The Cat in the Hat (OV)",
-   "info": "",
-   "date": "2026-12-08",
-   "time": "16:50",
-   "url": "https://www.filmladder.nl/kaartjes/1229708878"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Wild Horse Nine",
-   "info": "",
-   "date": "2026-12-08",
-   "time": "17:15",
-   "url": "https://www.filmladder.nl/kaartjes/1229708845"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Buddy",
-   "info": "",
-   "date": "2026-12-08",
-   "time": "18:00",
-   "url": "https://www.filmladder.nl/kaartjes/1229708951"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "info": "2D",
-   "date": "2026-12-08",
-   "time": "18:00",
-   "url": "https://www.filmladder.nl/kaartjes/1229708746"
   },
   {
    "venue": "Pathé",
@@ -500,15 +239,6 @@
    "time": "18:30",
    "url": "https://filmkoepel.nl/tickets/209611",
    "soldOut": false
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Disney’s Hexed (OV)",
-   "info": "Disney's Hexed (OV) 2D",
-   "date": "2026-12-08",
-   "time": "18:30",
-   "url": "https://www.filmladder.nl/kaartjes/1229708917"
   },
   {
    "venue": "Filmkoepel",
@@ -550,15 +280,6 @@
    "soldOut": false
   },
   {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Minotaur",
-   "info": "film · Andrey Zvyagintsev",
-   "date": "2026-12-08",
-   "time": "18:45",
-   "url": "https://www.schuur.nl/film/minotaur"
-  },
-  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Fatherland",
@@ -567,24 +288,6 @@
    "time": "18:50",
    "url": "https://filmkoepel.nl/tickets/209508",
    "soldOut": false
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Meet the Parents: Focker-In-Law",
-   "info": "",
-   "date": "2026-12-08",
-   "time": "18:50",
-   "url": "https://www.filmladder.nl/kaartjes/1229708717"
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Fatherland",
-   "info": "film · Pawel Pawlikowski",
-   "date": "2026-12-08",
-   "time": "19:00",
-   "url": "https://www.schuur.nl/film/fatherland"
   },
   {
    "venue": "Filmkoepel",
@@ -604,15 +307,6 @@
    "date": "2026-12-08",
    "time": "19:30",
    "url": "https://www.filmladder.nl/kaartjes/1229708775"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "info": "2D",
-   "date": "2026-12-08",
-   "time": "20:00",
-   "url": "https://www.filmladder.nl/kaartjes/1229708747"
   },
   {
    "venue": "Pathé",
@@ -3719,7 +3413,7 @@
    "date": "2026-12-12",
    "time": "20:00",
    "url": "https://patronaat.nl/event/back-to-the-disco-12-12-26/",
-   "soldOut": false
+   "soldOut": true
   },
   {
    "venue": "Phil",
@@ -3927,16 +3621,6 @@
    "date": "2026-12-12",
    "time": "23:00",
    "url": "https://www.filmladder.nl/kaartjes/1229833448"
-  },
-  {
-   "venue": "Patronaat",
-   "kind": "podium",
-   "title": "YUNA XL",
-   "info": "nachtleven · Stage 2 · House, trance en progressive komen samen op de dansvloer bij YUNA",
-   "date": "2026-12-12",
-   "time": "23:00",
-   "url": "https://patronaat.nl/event/yuna-xl-12-12-26/",
-   "soldOut": false
   },
   {
    "venue": "Pathé",
@@ -4726,6 +4410,16 @@
    "date": "2026-12-13",
    "time": "22:05",
    "url": "https://www.filmladder.nl/kaartjes/1229833473"
+  },
+  {
+   "venue": "Patronaat",
+   "kind": "podium",
+   "title": "YUNA XL",
+   "info": "nachtleven · Stage 3 · House, trance en progressive komen samen op de dansvloer bij YUNA",
+   "date": "2026-12-13",
+   "time": "23:00",
+   "url": "https://patronaat.nl/event/yuna-xl-12-12-26/",
+   "soldOut": false
   },
   {
    "venue": "Filmkoepel",
