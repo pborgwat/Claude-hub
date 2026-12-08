@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-07T15:11:54.322Z",
+ "generated": "2026-12-08T04:59:40.679Z",
  "days": [
-  "2026-12-07",
   "2026-12-08",
   "2026-12-09",
   "2026-12-10",
   "2026-12-11",
   "2026-12-12",
-  "2026-12-13"
+  "2026-12-13",
+  "2026-12-14"
  ],
  "status": {
   "Filmkoepel": {
    "ok": true,
-   "count": 207
+   "count": 208
   },
   "Schuur": {
    "ok": true,
-   "count": 76
+   "count": 81
   },
   "Phil": {
    "ok": true,
@@ -28,543 +28,10 @@
   },
   "Pathé": {
    "ok": true,
-   "count": 102
+   "count": 271
   }
  },
  "events": [
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Fatherland",
-   "info": "Pawel Pawlikowski · Zaal 2",
-   "date": "2026-12-07",
-   "time": "11:00",
-   "url": "https://filmkoepel.nl/tickets/209520",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "I Play Rocky",
-   "info": "Peter Farrelly · Zaal 1",
-   "date": "2026-12-07",
-   "time": "11:00",
-   "url": "https://filmkoepel.nl/tickets/209488",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Queen At Sea",
-   "info": "Lance Hammer · Zaal 5",
-   "date": "2026-12-07",
-   "time": "11:15",
-   "url": "https://filmkoepel.nl/tickets/209624",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Forêt ivre",
-   "info": "Manon Coubia · Zaal 3",
-   "date": "2026-12-07",
-   "time": "11:30",
-   "url": "https://filmkoepel.nl/tickets/209556",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Heysel 85",
-   "info": "Teodora Anna Mihai · Zaal 6",
-   "date": "2026-12-07",
-   "time": "11:45",
-   "url": "https://filmkoepel.nl/tickets/209660",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "De Notenkraker",
-   "info": "Zaal 4",
-   "date": "2026-12-07",
-   "time": "13:00",
-   "url": "https://filmkoepel.nl/tickets/195297",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Wild Horse Nine",
-   "info": "Martin McDonagh · Zaal 2",
-   "date": "2026-12-07",
-   "time": "13:00",
-   "url": "https://filmkoepel.nl/tickets/209527",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Fatherland",
-   "info": "Pawel Pawlikowski · Zaal 1",
-   "date": "2026-12-07",
-   "time": "13:45",
-   "url": "https://filmkoepel.nl/tickets/209495",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "George Michael – The Faith Tour",
-   "info": "David Austin, Andrew Morahan · Zaal 3",
-   "date": "2026-12-07",
-   "time": "13:45",
-   "url": "https://filmkoepel.nl/tickets/209561",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Club Kid",
-   "info": "Jordan Firstman · Zaal 5",
-   "date": "2026-12-07",
-   "time": "14:00",
-   "url": "https://filmkoepel.nl/tickets/209630",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Laatbloeier",
-   "info": "Jelle de Jonge · Zaal 6",
-   "date": "2026-12-07",
-   "time": "14:00",
-   "url": "https://filmkoepel.nl/tickets/209668",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Minotaur",
-   "info": "Andrey Zvyagintsev · Zaal 2",
-   "date": "2026-12-07",
-   "time": "15:30",
-   "url": "https://filmkoepel.nl/tickets/209541",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Behemoth!",
-   "info": "Tony Gilroy · Zaal 4",
-   "date": "2026-12-07",
-   "time": "15:45",
-   "url": "https://filmkoepel.nl/tickets/209603",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Fjord",
-   "info": "Christian Mungiu · Zaal 1",
-   "date": "2026-12-07",
-   "time": "15:45",
-   "url": "https://filmkoepel.nl/tickets/209501",
-   "soldOut": false
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Laatbloeier",
-   "info": "",
-   "date": "2026-12-07",
-   "time": "15:50",
-   "url": "https://www.filmladder.nl/kaartjes/1229708830"
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Minotaur",
-   "info": "film · Andrey Zvyagintsev",
-   "date": "2026-12-07",
-   "time": "16:00",
-   "url": "https://www.schuur.nl/film/minotaur"
-  },
-  {
-   "venue": "Schuur",
-   "kind": "podium",
-   "title": "Uurtje in het Schuurtje",
-   "info": "caféprogramma",
-   "date": "2026-12-07",
-   "time": "16:00",
-   "url": "https://www.schuur.nl/cafe/uurtje-in-het-schuurtje"
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Paper Tiger",
-   "info": "James Gray · Zaal 3",
-   "date": "2026-12-07",
-   "time": "16:15",
-   "url": "https://filmkoepel.nl/tickets/209569",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "The Cycle of Love",
-   "info": "Orlando von Einsiedel · Zaal 6",
-   "date": "2026-12-07",
-   "time": "16:15",
-   "url": "https://filmkoepel.nl/tickets/209676",
-   "soldOut": false
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Violent Night 2",
-   "info": "",
-   "date": "2026-12-07",
-   "time": "16:20",
-   "url": "https://www.filmladder.nl/kaartjes/1229708787"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Carnaval",
-   "info": "",
-   "date": "2026-12-07",
-   "time": "16:30",
-   "url": "https://www.filmladder.nl/kaartjes/1229708836"
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Time and Water",
-   "info": "Sara Dosa · Zaal 5",
-   "date": "2026-12-07",
-   "time": "16:45",
-   "url": "https://filmkoepel.nl/tickets/209639",
-   "soldOut": false
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Wild Horse Nine",
-   "info": "film · Martin McDonagh",
-   "date": "2026-12-07",
-   "time": "16:45",
-   "url": "https://www.schuur.nl/film/wild-horse-nine"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "The Cat in the Hat (OV)",
-   "info": "",
-   "date": "2026-12-07",
-   "time": "16:50",
-   "url": "https://www.filmladder.nl/kaartjes/1229708876"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Wild Horse Nine",
-   "info": "",
-   "date": "2026-12-07",
-   "time": "17:15",
-   "url": "https://www.filmladder.nl/kaartjes/1229708843"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "info": "2D",
-   "date": "2026-12-07",
-   "time": "18:00",
-   "url": "https://www.filmladder.nl/kaartjes/1229708742"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Wen Er Maar Aan",
-   "info": "",
-   "date": "2026-12-07",
-   "time": "18:10",
-   "url": "https://www.filmladder.nl/kaartjes/1229708886"
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Behemoth!",
-   "info": "Tony Gilroy · Zaal 4",
-   "date": "2026-12-07",
-   "time": "18:30",
-   "url": "https://filmkoepel.nl/tickets/209610",
-   "soldOut": false
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Disney’s Hexed (OV)",
-   "info": "Disney's Hexed (OV) 3D",
-   "date": "2026-12-07",
-   "time": "18:30",
-   "url": "https://www.filmladder.nl/kaartjes/1229708915"
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "The Cycle of Love",
-   "info": "Orlando von Einsiedel · Zaal 6",
-   "date": "2026-12-07",
-   "time": "18:30",
-   "url": "https://filmkoepel.nl/tickets/209683",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Wild Horse Nine",
-   "info": "Martin McDonagh · Zaal 2",
-   "date": "2026-12-07",
-   "time": "18:30",
-   "url": "https://filmkoepel.nl/tickets/209534",
-   "soldOut": false
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Wildwood",
-   "info": "",
-   "date": "2026-12-07",
-   "time": "18:40",
-   "url": "https://www.filmladder.nl/kaartjes/1229708854"
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "A Little Gray Wolf Will Come",
-   "info": "Zhanna Agalakova · Zaal 3",
-   "date": "2026-12-07",
-   "time": "18:45",
-   "url": "https://filmkoepel.nl/tickets/209576",
-   "soldOut": false
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Amélie",
-   "info": "klassieker · Jean-Pierre Jeunet",
-   "date": "2026-12-07",
-   "time": "18:45",
-   "url": "https://www.schuur.nl/film/amélie"
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Fatherland",
-   "info": "Pawel Pawlikowski · Zaal 1",
-   "date": "2026-12-07",
-   "time": "18:50",
-   "url": "https://filmkoepel.nl/tickets/209507",
-   "soldOut": false
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Meet the Parents: Focker-In-Law",
-   "info": "",
-   "date": "2026-12-07",
-   "time": "18:50",
-   "url": "https://www.filmladder.nl/kaartjes/1229708713"
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Fatherland",
-   "info": "film · Pawel Pawlikowski",
-   "date": "2026-12-07",
-   "time": "19:00",
-   "url": "https://www.schuur.nl/film/fatherland"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Fatherland",
-   "info": "",
-   "date": "2026-12-07",
-   "time": "19:00",
-   "url": "https://www.filmladder.nl/kaartjes/1229184227"
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "The Only Living Pickpocket in New York",
-   "info": "Noah Segan · Zaal 5",
-   "date": "2026-12-07",
-   "time": "19:00",
-   "url": "https://filmkoepel.nl/tickets/209646",
-   "soldOut": false
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Ebenezer",
-   "info": "",
-   "date": "2026-12-07",
-   "time": "19:25",
-   "url": "https://www.filmladder.nl/kaartjes/1229708772"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "info": "2D",
-   "date": "2026-12-07",
-   "time": "20:00",
-   "url": "https://www.filmladder.nl/kaartjes/1229708743"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Meet the Parents: Focker-In-Law",
-   "info": "",
-   "date": "2026-12-07",
-   "time": "20:40",
-   "url": "https://www.filmladder.nl/kaartjes/1229708714"
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Amélie",
-   "info": "Jean-Pierre Jeunet · Zaal 6",
-   "date": "2026-12-07",
-   "time": "20:45",
-   "url": "https://filmkoepel.nl/tickets/209690",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Fjord",
-   "info": "Christian Mungiu · Zaal 1",
-   "date": "2026-12-07",
-   "time": "20:45",
-   "url": "https://filmkoepel.nl/tickets/209513",
-   "soldOut": false
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Minotaur",
-   "info": "film · Andrey Zvyagintsev",
-   "date": "2026-12-07",
-   "time": "20:45",
-   "url": "https://www.schuur.nl/film/minotaur"
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Paper Tiger",
-   "info": "James Gray · Zaal 3",
-   "date": "2026-12-07",
-   "time": "20:50",
-   "url": "https://filmkoepel.nl/tickets/209584",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Minotaur",
-   "info": "Andrey Zvyagintsev · Zaal 2",
-   "date": "2026-12-07",
-   "time": "21:00",
-   "url": "https://filmkoepel.nl/tickets/209548",
-   "soldOut": false
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "info": "Francis Lawrence · Zaal 5",
-   "date": "2026-12-07",
-   "time": "21:00",
-   "url": "https://filmkoepel.nl/tickets/209653",
-   "soldOut": false
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Verity",
-   "info": "",
-   "date": "2026-12-07",
-   "time": "21:00",
-   "url": "https://www.filmladder.nl/kaartjes/1229708797"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Ebenezer",
-   "info": "",
-   "date": "2026-12-07",
-   "time": "21:10",
-   "url": "https://www.filmladder.nl/kaartjes/1229708773"
-  },
-  {
-   "venue": "Filmkoepel",
-   "kind": "film",
-   "title": "Behemoth!",
-   "info": "Tony Gilroy · Zaal 4",
-   "date": "2026-12-07",
-   "time": "21:15",
-   "url": "https://filmkoepel.nl/tickets/209617",
-   "soldOut": false
-  },
-  {
-   "venue": "Schuur",
-   "kind": "film",
-   "title": "Fjord",
-   "info": "film · Christian Mungiu",
-   "date": "2026-12-07",
-   "time": "21:15",
-   "url": "https://www.schuur.nl/film/fjord"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "I Play Rocky",
-   "info": "",
-   "date": "2026-12-07",
-   "time": "21:20",
-   "url": "https://www.filmladder.nl/kaartjes/1229708936"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "How to Rob a Bank",
-   "info": "",
-   "date": "2026-12-07",
-   "time": "21:30",
-   "url": "https://www.filmladder.nl/kaartjes/1229708821"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Violent Night 2",
-   "info": "",
-   "date": "2026-12-07",
-   "time": "21:40",
-   "url": "https://www.filmladder.nl/kaartjes/1229708788"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Buddy",
-   "info": "",
-   "date": "2026-12-07",
-   "time": "22:00",
-   "url": "https://www.filmladder.nl/kaartjes/1229708950"
-  },
   {
    "venue": "Filmkoepel",
    "kind": "film",
@@ -709,15 +176,6 @@
   {
    "venue": "Pathé",
    "kind": "film",
-   "title": "Godzilla Minus Zero",
-   "info": "",
-   "date": "2026-12-08",
-   "time": "12:40",
-   "url": "https://www.filmladder.nl/kaartjes/1229708942"
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
    "title": "I Play Rocky",
    "info": "",
    "date": "2026-12-08",
@@ -751,15 +209,6 @@
    "time": "13:00",
    "url": "https://filmkoepel.nl/tickets/209528",
    "soldOut": false
-  },
-  {
-   "venue": "Pathé",
-   "kind": "film",
-   "title": "Heart of the Beast",
-   "info": "",
-   "date": "2026-12-08",
-   "time": "13:20",
-   "url": "https://www.filmladder.nl/kaartjes/1229794923"
   },
   {
    "venue": "Schuur",
@@ -2032,6 +1481,15 @@
    "soldOut": false
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "11:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833539"
+  },
+  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Heysel 85",
@@ -2049,6 +1507,15 @@
    "date": "2026-12-10",
    "time": "11:00",
    "url": "https://www.schuur.nl/film/the-year-of-the-ghost"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Debut",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "11:10",
+   "url": "https://www.filmladder.nl/kaartjes/1229833512"
   },
   {
    "venue": "Filmkoepel",
@@ -2080,6 +1547,24 @@
    "soldOut": false
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "11:20",
+   "url": "https://www.filmladder.nl/kaartjes/1229833501"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "info": "2D",
+   "date": "2026-12-10",
+   "time": "11:20",
+   "url": "https://www.filmladder.nl/kaartjes/1229833345"
+  },
+  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Paper Tiger",
@@ -2090,6 +1575,33 @@
    "soldOut": false
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Skeer",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "11:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833440"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Cat in the Hat (OV)",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "11:40",
+   "url": "https://www.filmladder.nl/kaartjes/1229833493"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Wild Horse Nine",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "11:50",
+   "url": "https://www.filmladder.nl/kaartjes/1229833457"
+  },
+  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Forêt ivre",
@@ -2098,6 +1610,33 @@
    "time": "12:00",
    "url": "https://filmkoepel.nl/tickets/210232",
    "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Meet the Parents: Focker-In-Law",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "12:20",
+   "url": "https://www.filmladder.nl/kaartjes/1229833322"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "I Play Rocky",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "12:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833544"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "info": "2D",
+   "date": "2026-12-10",
+   "time": "13:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833346"
   },
   {
    "venue": "Schuur",
@@ -2148,6 +1687,24 @@
    "url": "https://www.schuur.nl/film/fjord"
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Cat in the Hat (OV)",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "13:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833494"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Victorian Psycho",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "13:40",
+   "url": "https://www.filmladder.nl/kaartjes/1229833465"
+  },
+  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Fatherland",
@@ -2168,6 +1725,15 @@
    "soldOut": false
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Ebenezer",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "14:10",
+   "url": "https://www.filmladder.nl/kaartjes/1229833384"
+  },
+  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "A Little Gray Wolf Will Come",
@@ -2178,6 +1744,24 @@
    "soldOut": false
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Meet the Parents: Focker-In-Law",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "14:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833323"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Debut",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "14:40",
+   "url": "https://www.filmladder.nl/kaartjes/1229833513"
+  },
+  {
    "venue": "Schuur",
    "kind": "film",
    "title": "Fatherland",
@@ -2185,6 +1769,24 @@
    "date": "2026-12-10",
    "time": "15:00",
    "url": "https://www.schuur.nl/film/fatherland"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Laatbloeier",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "15:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833433"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Violent Night 2",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "15:20",
+   "url": "https://www.filmladder.nl/kaartjes/1229833408"
   },
   {
    "venue": "Filmkoepel",
@@ -2205,6 +1807,24 @@
    "time": "15:45",
    "url": "https://filmkoepel.nl/tickets/210182",
    "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Disney’s Hexed (NL)",
+   "info": "Disney's Hexed (NL) 2D",
+   "date": "2026-12-10",
+   "time": "15:50",
+   "url": "https://www.filmladder.nl/kaartjes/1229833481"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Skeer",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "16:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833441"
   },
   {
    "venue": "Filmkoepel",
@@ -2256,6 +1876,15 @@
    "soldOut": false
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "info": "2D",
+   "date": "2026-12-10",
+   "time": "16:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833347"
+  },
+  {
    "venue": "Schuur",
    "kind": "film",
    "title": "Nagi Notes",
@@ -2263,6 +1892,51 @@
    "date": "2026-12-10",
    "time": "16:45",
    "url": "https://www.schuur.nl/film/nagi-notes"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "How to Rob a Bank",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "16:50",
+   "url": "https://www.filmladder.nl/kaartjes/1229833423"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Victorian Psycho",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "17:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833466"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Disney’s Hexed (OV)",
+   "info": "Disney's Hexed (OV) 2D",
+   "date": "2026-12-10",
+   "time": "17:15",
+   "url": "https://www.filmladder.nl/kaartjes/1229833532"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Meet the Parents: Focker-In-Law",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "17:50",
+   "url": "https://www.filmladder.nl/kaartjes/1229833324"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "info": "2D",
+   "date": "2026-12-10",
+   "time": "18:10",
+   "url": "https://www.filmladder.nl/kaartjes/1229833348"
   },
   {
    "venue": "Filmkoepel",
@@ -2293,6 +1967,15 @@
    "time": "18:30",
    "url": "https://filmkoepel.nl/tickets/210225",
    "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Wild Horse Nine",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "18:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833458"
   },
   {
    "venue": "Filmkoepel",
@@ -2352,6 +2035,24 @@
    "url": "https://www.schuur.nl/film/the-diary-of-a-chambermaid"
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Debut",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "19:10",
+   "url": "https://www.filmladder.nl/kaartjes/1229833514"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Skeer",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "19:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833442"
+  },
+  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "You Can See Everything",
@@ -2360,6 +2061,15 @@
    "time": "19:30",
    "url": "https://filmkoepel.nl/tickets/208039",
    "soldOut": true
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Wen Er Maar Aan",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "19:40",
+   "url": "https://www.filmladder.nl/kaartjes/1229833527"
   },
   {
    "venue": "Schuur",
@@ -2389,6 +2099,24 @@
    "time": "20:00",
    "url": "https://philhaarlem.nl/agenda/maaike-ouboter-band",
    "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "info": "2D",
+   "date": "2026-12-10",
+   "time": "20:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833349"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Ebenezer",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "20:20",
+   "url": "https://www.filmladder.nl/kaartjes/1229833385"
   },
   {
    "venue": "Schuur",
@@ -2439,6 +2167,15 @@
    "url": "https://www.schuur.nl/film/fjord"
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Meet the Parents: Focker-In-Law",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "21:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833325"
+  },
+  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Minotaur",
@@ -2447,6 +2184,15 @@
    "time": "21:00",
    "url": "https://filmkoepel.nl/tickets/210218",
    "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "I Play Rocky",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "21:15",
+   "url": "https://www.filmladder.nl/kaartjes/1229833545"
   },
   {
    "venue": "Schuur",
@@ -2468,6 +2214,51 @@
    "soldOut": false
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "How to Rob a Bank",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "21:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833424"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Violent Night 2",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "21:40",
+   "url": "https://www.filmladder.nl/kaartjes/1229833409"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Skeer",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "21:45",
+   "url": "https://www.filmladder.nl/kaartjes/1229833443"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Victorian Psycho",
+   "info": "",
+   "date": "2026-12-10",
+   "time": "22:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833467"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "11:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833502"
+  },
+  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Fatherland",
@@ -2478,6 +2269,15 @@
    "soldOut": false
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "11:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833540"
+  },
+  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Heysel 85",
@@ -2486,6 +2286,24 @@
    "time": "11:00",
    "url": "https://filmkoepel.nl/tickets/210261",
    "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Juf Braaksel en het Meesterbrein",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "11:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833416"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "info": "2D",
+   "date": "2026-12-11",
+   "time": "11:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833350"
   },
   {
    "venue": "Schuur",
@@ -2526,6 +2344,24 @@
    "soldOut": false
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Violent Night 2",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "11:15",
+   "url": "https://www.filmladder.nl/kaartjes/1229833410"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Ebenezer",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "11:20",
+   "url": "https://www.filmladder.nl/kaartjes/1229833386"
+  },
+  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Paper Tiger",
@@ -2546,6 +2382,42 @@
    "soldOut": false
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Meet the Parents: Focker-In-Law",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "12:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833326"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Great Escaper",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "12:10",
+   "url": "https://www.filmladder.nl/kaartjes/1229833313"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Debut",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "12:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833515"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Wild Horse Nine",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "12:40",
+   "url": "https://www.filmladder.nl/kaartjes/1229833459"
+  },
+  {
    "venue": "Schuur",
    "kind": "film",
    "title": "Fatherland",
@@ -2553,6 +2425,15 @@
    "date": "2026-12-11",
    "time": "13:00",
    "url": "https://www.schuur.nl/film/fatherland"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "I Play Rocky",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "13:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833546"
   },
   {
    "venue": "Filmkoepel",
@@ -2585,6 +2466,15 @@
    "soldOut": false
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "13:40",
+   "url": "https://www.filmladder.nl/kaartjes/1229833503"
+  },
+  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Fatherland",
@@ -2593,6 +2483,15 @@
    "time": "13:45",
    "url": "https://filmkoepel.nl/tickets/210177",
    "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Cat in the Hat (OV)",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "13:50",
+   "url": "https://www.filmladder.nl/kaartjes/1229833495"
   },
   {
    "venue": "Filmkoepel",
@@ -2624,6 +2523,24 @@
    "soldOut": false
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Asterix: Het Koninkrijk van Nubië",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "14:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833379"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "info": "2D",
+   "date": "2026-12-11",
+   "time": "14:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833351"
+  },
+  {
    "venue": "Schuur",
    "kind": "film",
    "title": "Nagi Notes",
@@ -2631,6 +2548,33 @@
    "date": "2026-12-11",
    "time": "14:45",
    "url": "https://www.schuur.nl/film/nagi-notes"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Juf Braaksel en het Meesterbrein",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "14:50",
+   "url": "https://www.filmladder.nl/kaartjes/1229833417"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Skeer",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "15:15",
+   "url": "https://www.filmladder.nl/kaartjes/1229833444"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Meet the Parents: Focker-In-Law",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "15:20",
+   "url": "https://www.filmladder.nl/kaartjes/1229833327"
   },
   {
    "venue": "Filmkoepel",
@@ -2641,6 +2585,15 @@
    "time": "15:30",
    "url": "https://filmkoepel.nl/tickets/210212",
    "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Cat in the Hat (NL)",
+   "info": "2D",
+   "date": "2026-12-11",
+   "time": "15:40",
+   "url": "https://www.filmladder.nl/kaartjes/1229833316"
   },
   {
    "venue": "Filmkoepel",
@@ -2692,6 +2645,15 @@
    "soldOut": false
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Disney’s Hexed (NL)",
+   "info": "Disney's Hexed (NL) 2D",
+   "date": "2026-12-11",
+   "time": "16:20",
+   "url": "https://www.filmladder.nl/kaartjes/1229833482"
+  },
+  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Laatbloeier",
@@ -2702,6 +2664,24 @@
    "soldOut": false
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Ebenezer",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "16:40",
+   "url": "https://www.filmladder.nl/kaartjes/1229833387"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Wen Er Maar Aan",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "16:40",
+   "url": "https://www.filmladder.nl/kaartjes/1229833528"
+  },
+  {
    "venue": "Schuur",
    "kind": "film",
    "title": "Fatherland",
@@ -2709,6 +2689,42 @@
    "date": "2026-12-11",
    "time": "17:00",
    "url": "https://www.schuur.nl/film/fatherland"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Victorian Psycho",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "17:20",
+   "url": "https://www.filmladder.nl/kaartjes/1229833468"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Meet the Parents: Focker-In-Law",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "17:50",
+   "url": "https://www.filmladder.nl/kaartjes/1229833328"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "info": "2D",
+   "date": "2026-12-11",
+   "time": "18:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833352"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Disney’s Hexed (OV)",
+   "info": "Disney's Hexed (OV) 2D",
+   "date": "2026-12-11",
+   "time": "18:10",
+   "url": "https://www.filmladder.nl/kaartjes/1229833533"
   },
   {
    "venue": "Filmkoepel",
@@ -2770,6 +2786,15 @@
    "soldOut": false
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Laatbloeier",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "18:50",
+   "url": "https://www.filmladder.nl/kaartjes/1229833434"
+  },
+  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "The Cycle of Love",
@@ -2789,6 +2814,24 @@
    "url": "https://www.schuur.nl/film/the-debut"
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Ebenezer",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "19:10",
+   "url": "https://www.filmladder.nl/kaartjes/1229833388"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "info": "2D",
+   "date": "2026-12-11",
+   "time": "19:20",
+   "url": "https://www.filmladder.nl/kaartjes/1229833353"
+  },
+  {
    "venue": "Patronaat",
    "kind": "podium",
    "title": "Prins S. en de Geit + Zoef",
@@ -2797,6 +2840,15 @@
    "time": "19:30",
    "url": "https://patronaat.nl/event/prins-s-en-de-geit-11-12-26/",
    "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Debut",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "19:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833516"
   },
   {
    "venue": "Phil",
@@ -2818,6 +2870,15 @@
    "url": "https://www.schuur.nl/producties/venus-adonis"
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Skeer",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "20:20",
+   "url": "https://www.filmladder.nl/kaartjes/1229833445"
+  },
+  {
    "venue": "Schuur",
    "kind": "podium",
    "title": "NOISE",
@@ -2835,6 +2896,15 @@
    "time": "20:30",
    "url": "https://filmkoepel.nl/tickets/210334",
    "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Meet the Parents: Focker-In-Law",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "20:40",
+   "url": "https://www.filmladder.nl/kaartjes/1229833329"
   },
   {
    "venue": "Filmkoepel",
@@ -2877,6 +2947,15 @@
    "soldOut": false
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "I Play Rocky",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "21:10",
+   "url": "https://www.filmladder.nl/kaartjes/1229833547"
+  },
+  {
    "venue": "Schuur",
    "kind": "film",
    "title": "Fjord",
@@ -2905,6 +2984,51 @@
    "url": "https://www.schuur.nl/film/the-diary-of-a-chambermaid"
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "info": "2D",
+   "date": "2026-12-11",
+   "time": "21:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833354"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Ebenezer",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "21:45",
+   "url": "https://www.filmladder.nl/kaartjes/1229833389"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "How to Rob a Bank",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "21:50",
+   "url": "https://www.filmladder.nl/kaartjes/1229833425"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Violent Night 2",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "22:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833411"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Victorian Psycho",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "22:50",
+   "url": "https://www.filmladder.nl/kaartjes/1229833469"
+  },
+  {
    "venue": "Patronaat",
    "kind": "podium",
    "title": "Buzzzin",
@@ -2925,6 +3049,87 @@
    "soldOut": false
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Skeer",
+   "info": "",
+   "date": "2026-12-11",
+   "time": "23:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833446"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "09:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833541"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "09:40",
+   "url": "https://www.filmladder.nl/kaartjes/1229833504"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Disney’s Hexed (NL)",
+   "info": "Disney's Hexed (NL) 2D",
+   "date": "2026-12-12",
+   "time": "09:40",
+   "url": "https://www.filmladder.nl/kaartjes/1229833483"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Laatbloeier",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "09:45",
+   "url": "https://www.filmladder.nl/kaartjes/1229833435"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Cat in the Hat (NL)",
+   "info": "2D",
+   "date": "2026-12-12",
+   "time": "09:50",
+   "url": "https://www.filmladder.nl/kaartjes/1229833317"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Are We Alone?",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833553"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Asterix: Het Koninkrijk van Nubië",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "10:10",
+   "url": "https://www.filmladder.nl/kaartjes/1229833380"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Wen Er Maar Aan",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "10:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833529"
+  },
+  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Fatherland",
@@ -2933,6 +3138,15 @@
    "time": "11:00",
    "url": "https://filmkoepel.nl/tickets/210199",
    "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Debut",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "11:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833517"
   },
   {
    "venue": "Schuur",
@@ -2983,6 +3197,15 @@
    "soldOut": false
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "info": "2D",
+   "date": "2026-12-12",
+   "time": "11:20",
+   "url": "https://www.filmladder.nl/kaartjes/1229833355"
+  },
+  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Paper Tiger",
@@ -3001,6 +3224,60 @@
    "time": "11:45",
    "url": "https://filmkoepel.nl/tickets/210236",
    "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Ebenezer",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "12:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833390"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Juf Braaksel en het Meesterbrein",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "12:05",
+   "url": "https://www.filmladder.nl/kaartjes/1229833418"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Disney’s Hexed (NL)",
+   "info": "Disney's Hexed (NL) 2D",
+   "date": "2026-12-12",
+   "time": "12:15",
+   "url": "https://www.filmladder.nl/kaartjes/1229833484"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Great Escaper",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "12:20",
+   "url": "https://www.filmladder.nl/kaartjes/1229833314"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "12:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833505"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Cat in the Hat (NL)",
+   "info": "2D",
+   "date": "2026-12-12",
+   "time": "12:50",
+   "url": "https://www.filmladder.nl/kaartjes/1229833318"
   },
   {
    "venue": "Filmkoepel",
@@ -3033,6 +3310,15 @@
    "soldOut": false
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Juf Braaksel en het Meesterbrein",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "13:20",
+   "url": "https://www.filmladder.nl/kaartjes/1229833419"
+  },
+  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Fatherland",
@@ -3050,6 +3336,15 @@
    "date": "2026-12-12",
    "time": "13:45",
    "url": "https://www.schuur.nl/film/the-debut"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Asterix: Het Koninkrijk van Nubië",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "14:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833381"
   },
   {
    "venue": "Filmkoepel",
@@ -3083,6 +3378,42 @@
   {
    "venue": "Pathé",
    "kind": "film",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "info": "2D",
+   "date": "2026-12-12",
+   "time": "14:20",
+   "url": "https://www.filmladder.nl/kaartjes/1229833356"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Meet the Parents: Focker-In-Law",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "14:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833330"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Disney’s Hexed (OV)",
+   "info": "Disney's Hexed (OV) 3D",
+   "date": "2026-12-12",
+   "time": "14:40",
+   "url": "https://www.filmladder.nl/kaartjes/1229833534"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Ebenezer",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "14:50",
+   "url": "https://www.filmladder.nl/kaartjes/1229833391"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
    "title": "André Rieu’s 2026 Christmas Concert: Let It Snow",
    "info": "André Rieu's 2026 Christmas Concert: Let It Snow",
    "date": "2026-12-12",
@@ -3097,6 +3428,24 @@
    "date": "2026-12-12",
    "time": "15:00",
    "url": "https://www.schuur.nl/producties/venus-adonis"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Are We Alone?",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "15:20",
+   "url": "https://www.filmladder.nl/kaartjes/1229833554"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Disney’s Hexed (NL)",
+   "info": "Disney's Hexed (NL) 3D",
+   "date": "2026-12-12",
+   "time": "15:20",
+   "url": "https://www.filmladder.nl/kaartjes/1229833485"
   },
   {
    "venue": "Filmkoepel",
@@ -3147,6 +3496,15 @@
    "url": "https://www.schuur.nl/film/fjord"
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Cat in the Hat (NL)",
+   "info": "2D",
+   "date": "2026-12-12",
+   "time": "16:10",
+   "url": "https://www.filmladder.nl/kaartjes/1229833319"
+  },
+  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Amélie",
@@ -3177,6 +3535,60 @@
    "soldOut": false
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Meet the Parents: Focker-In-Law",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "17:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833331"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Racing Johnny",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "17:10",
+   "url": "https://www.filmladder.nl/kaartjes/1229833556"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Ebenezer",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "17:15",
+   "url": "https://www.filmladder.nl/kaartjes/1229833392"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "How to Rob a Bank",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "17:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833426"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Wild Horse Nine",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "17:50",
+   "url": "https://www.filmladder.nl/kaartjes/1229833460"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "info": "2D",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833357"
+  },
+  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "The Debut",
@@ -3205,6 +3617,24 @@
    "time": "18:30",
    "url": "https://filmkoepel.nl/tickets/210227",
    "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Ebenezer",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "18:40",
+   "url": "https://www.filmladder.nl/kaartjes/1229833393"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Skeer",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "18:40",
+   "url": "https://www.filmladder.nl/kaartjes/1229833447"
   },
   {
    "venue": "Filmkoepel",
@@ -3255,6 +3685,33 @@
    "url": "https://www.schuur.nl/film/the-diary-of-a-chambermaid"
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Cat in the Hat (OV)",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "19:10",
+   "url": "https://www.filmladder.nl/kaartjes/1229833496"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Meet the Parents: Focker-In-Law",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "19:20",
+   "url": "https://www.filmladder.nl/kaartjes/1229833332"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Disney’s Hexed (OV)",
+   "info": "Disney's Hexed (OV) 2D",
+   "date": "2026-12-12",
+   "time": "19:50",
+   "url": "https://www.filmladder.nl/kaartjes/1229833535"
+  },
+  {
    "venue": "Patronaat",
    "kind": "podium",
    "title": "Back to the Disco",
@@ -3292,6 +3749,24 @@
    "date": "2026-12-12",
    "time": "20:00",
    "url": "https://www.schuur.nl/producties/venus-adonis"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Debut",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "20:15",
+   "url": "https://www.filmladder.nl/kaartjes/1229833518"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Ebenezer",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "20:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833394"
   },
   {
    "venue": "Patronaat",
@@ -3332,6 +3807,15 @@
    "time": "20:45",
    "url": "https://filmkoepel.nl/tickets/210255",
    "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Victorian Psycho",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "20:50",
+   "url": "https://www.filmladder.nl/kaartjes/1229833470"
   },
   {
    "venue": "Filmkoepel",
@@ -3382,6 +3866,69 @@
    "soldOut": false
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Meet the Parents: Focker-In-Law",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "21:20",
+   "url": "https://www.filmladder.nl/kaartjes/1229833333"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "info": "2D",
+   "date": "2026-12-12",
+   "time": "21:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833358"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Ebenezer",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "21:50",
+   "url": "https://www.filmladder.nl/kaartjes/1229833395"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "I Play Rocky",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833548"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "How to Rob a Bank",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "22:20",
+   "url": "https://www.filmladder.nl/kaartjes/1229833427"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Violent Night 2",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "22:40",
+   "url": "https://www.filmladder.nl/kaartjes/1229833412"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Skeer",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "23:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833448"
+  },
+  {
    "venue": "Patronaat",
    "kind": "podium",
    "title": "YUNA XL",
@@ -3390,6 +3937,69 @@
    "time": "23:00",
    "url": "https://patronaat.nl/event/yuna-xl-12-12-26/",
    "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Victorian Psycho",
+   "info": "",
+   "date": "2026-12-12",
+   "time": "23:05",
+   "url": "https://www.filmladder.nl/kaartjes/1229833471"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
+   "info": "",
+   "date": "2026-12-13",
+   "time": "09:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833506"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Disney’s Hexed (NL)",
+   "info": "Disney's Hexed (NL) 2D",
+   "date": "2026-12-13",
+   "time": "09:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833486"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Juf Braaksel en het Meesterbrein",
+   "info": "",
+   "date": "2026-12-13",
+   "time": "09:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833420"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Ebenezer",
+   "info": "",
+   "date": "2026-12-13",
+   "time": "10:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833396"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "info": "2D",
+   "date": "2026-12-13",
+   "time": "10:10",
+   "url": "https://www.filmladder.nl/kaartjes/1229833359"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Racing Johnny",
+   "info": "",
+   "date": "2026-12-13",
+   "time": "10:25",
+   "url": "https://www.filmladder.nl/kaartjes/1229833557"
   },
   {
    "venue": "Schuur",
@@ -3430,6 +4040,15 @@
    "soldOut": false
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
+   "info": "",
+   "date": "2026-12-13",
+   "time": "11:10",
+   "url": "https://www.filmladder.nl/kaartjes/1229833507"
+  },
+  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Fleabag",
@@ -3448,6 +4067,15 @@
    "time": "11:15",
    "url": "https://filmkoepel.nl/tickets/210307",
    "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Ebenezer",
+   "info": "",
+   "date": "2026-12-13",
+   "time": "11:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833397"
   },
   {
    "venue": "Filmkoepel",
@@ -3470,6 +4098,15 @@
    "soldOut": false
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "info": "2D",
+   "date": "2026-12-13",
+   "time": "12:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833360"
+  },
+  {
    "venue": "Schuur",
    "kind": "film",
    "title": "De Kerst van Ernest & Célestine",
@@ -3479,6 +4116,15 @@
    "url": "https://www.schuur.nl/film/de-kerst-van-ernest-célestine"
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Asterix: Het Koninkrijk van Nubië",
+   "info": "",
+   "date": "2026-12-13",
+   "time": "12:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833382"
+  },
+  {
    "venue": "Schuur",
    "kind": "film",
    "title": "The Debut",
@@ -3486,6 +4132,15 @@
    "date": "2026-12-13",
    "time": "12:30",
    "url": "https://www.schuur.nl/film/the-debut"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Disney’s Hexed (NL)",
+   "info": "Disney's Hexed (NL) 2D",
+   "date": "2026-12-13",
+   "time": "12:50",
+   "url": "https://www.filmladder.nl/kaartjes/1229833487"
   },
   {
    "venue": "Filmkoepel",
@@ -3527,6 +4182,15 @@
    "soldOut": false
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Juf Braaksel en het Meesterbrein",
+   "info": "",
+   "date": "2026-12-13",
+   "time": "13:45",
+   "url": "https://www.filmladder.nl/kaartjes/1229833421"
+  },
+  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "The Cat in the Hat (NL)",
@@ -3556,6 +4220,15 @@
    "url": "https://www.schuur.nl/film/the-diary-of-a-chambermaid"
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "info": "2D",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833361"
+  },
+  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "The Lord of the Rings: The Two Towers",
@@ -3573,6 +4246,15 @@
    "date": "2026-12-13",
    "time": "14:20",
    "url": "https://www.filmladder.nl/kaartjes/1229184232"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Are We Alone?",
+   "info": "",
+   "date": "2026-12-13",
+   "time": "14:40",
+   "url": "https://www.filmladder.nl/kaartjes/1229833555"
   },
   {
    "venue": "Schuur",
@@ -3623,6 +4305,15 @@
    "soldOut": false
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Disney’s Hexed (NL)",
+   "info": "Disney's Hexed (NL) 2D",
+   "date": "2026-12-13",
+   "time": "15:25",
+   "url": "https://www.filmladder.nl/kaartjes/1229833488"
+  },
+  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Minotaur",
@@ -3631,6 +4322,24 @@
    "time": "15:30",
    "url": "https://filmkoepel.nl/tickets/210214",
    "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "info": "2D",
+   "date": "2026-12-13",
+   "time": "15:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833362"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Cat in the Hat (NL)",
+   "info": "2D",
+   "date": "2026-12-13",
+   "time": "15:45",
+   "url": "https://www.filmladder.nl/kaartjes/1229833320"
   },
   {
    "venue": "Schuur",
@@ -3700,6 +4409,51 @@
    "url": "https://www.filmladder.nl/kaartjes/1229676657"
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "info": "2D",
+   "date": "2026-12-13",
+   "time": "17:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833363"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Meet the Parents: Focker-In-Law",
+   "info": "",
+   "date": "2026-12-13",
+   "time": "17:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833334"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Ebenezer",
+   "info": "",
+   "date": "2026-12-13",
+   "time": "18:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833398"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Victorian Psycho",
+   "info": "",
+   "date": "2026-12-13",
+   "time": "18:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833472"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Debut",
+   "info": "",
+   "date": "2026-12-13",
+   "time": "18:20",
+   "url": "https://www.filmladder.nl/kaartjes/1229833519"
+  },
+  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "The Debut",
@@ -3738,6 +4492,15 @@
    "time": "18:45",
    "url": "https://filmkoepel.nl/tickets/210248",
    "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Disney’s Hexed (OV)",
+   "info": "Disney's Hexed (OV) 2D",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833536"
   },
   {
    "venue": "Filmkoepel",
@@ -3787,6 +4550,24 @@
    "url": "https://www.schuur.nl/film/the-debut"
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Meet the Parents: Focker-In-Law",
+   "info": "",
+   "date": "2026-12-13",
+   "time": "19:45",
+   "url": "https://www.filmladder.nl/kaartjes/1229833335"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Skeer",
+   "info": "",
+   "date": "2026-12-13",
+   "time": "19:50",
+   "url": "https://www.filmladder.nl/kaartjes/1229833449"
+  },
+  {
    "venue": "Patronaat",
    "kind": "podium",
    "title": "Niels Geusebroek sings Coldplay",
@@ -3797,6 +4578,15 @@
    "soldOut": false
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Wild Horse Nine",
+   "info": "",
+   "date": "2026-12-13",
+   "time": "20:15",
+   "url": "https://www.filmladder.nl/kaartjes/1229833461"
+  },
+  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "George Michael – The Faith Tour",
@@ -3805,6 +4595,24 @@
    "time": "20:30",
    "url": "https://filmkoepel.nl/tickets/210340",
    "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "info": "2D",
+   "date": "2026-12-13",
+   "time": "20:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833364"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Ebenezer",
+   "info": "",
+   "date": "2026-12-13",
+   "time": "20:40",
+   "url": "https://www.filmladder.nl/kaartjes/1229833399"
   },
   {
    "venue": "Filmkoepel",
@@ -3827,6 +4635,15 @@
    "soldOut": false
   },
   {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "I Play Rocky",
+   "info": "",
+   "date": "2026-12-13",
+   "time": "20:50",
+   "url": "https://www.filmladder.nl/kaartjes/1229833549"
+  },
+  {
    "venue": "Filmkoepel",
    "kind": "film",
    "title": "Behemoth!",
@@ -3845,6 +4662,15 @@
    "time": "21:00",
    "url": "https://filmkoepel.nl/tickets/210221",
    "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Great Escaper",
+   "info": "",
+   "date": "2026-12-13",
+   "time": "21:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833315"
   },
   {
    "venue": "Schuur",
@@ -3873,6 +4699,756 @@
    "date": "2026-12-13",
    "time": "21:30",
    "url": "https://www.schuur.nl/film/fatherland"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "How to Rob a Bank",
+   "info": "",
+   "date": "2026-12-13",
+   "time": "21:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833428"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Violent Night 2",
+   "info": "",
+   "date": "2026-12-13",
+   "time": "22:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833413"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Victorian Psycho",
+   "info": "",
+   "date": "2026-12-13",
+   "time": "22:05",
+   "url": "https://www.filmladder.nl/kaartjes/1229833473"
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "Club Kid",
+   "info": "Jordan Firstman · Zaal 1",
+   "date": "2026-12-14",
+   "time": "11:00",
+   "url": "https://filmkoepel.nl/tickets/210173",
+   "soldOut": false
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "Fatherland",
+   "info": "Pawel Pawlikowski · Zaal 2",
+   "date": "2026-12-14",
+   "time": "11:00",
+   "url": "https://filmkoepel.nl/tickets/210201",
+   "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "11:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833542"
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "Heysel 85",
+   "info": "Teodora Anna Mihai · Zaal 4",
+   "date": "2026-12-14",
+   "time": "11:00",
+   "url": "https://filmkoepel.nl/tickets/210264",
+   "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Debut",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "11:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833520"
+  },
+  {
+   "venue": "Schuur",
+   "kind": "film",
+   "title": "Whispers in May",
+   "info": "documentaire · Dongnan Chen",
+   "date": "2026-12-14",
+   "time": "11:00",
+   "url": "https://www.schuur.nl/film/whispers-in-may"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "info": "2D",
+   "date": "2026-12-14",
+   "time": "11:10",
+   "url": "https://www.filmladder.nl/kaartjes/1229833365"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Wild Horse Nine",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "11:10",
+   "url": "https://www.filmladder.nl/kaartjes/1229833462"
+  },
+  {
+   "venue": "Schuur",
+   "kind": "film",
+   "title": "The Debut",
+   "info": "film · Jesse Eisenberg",
+   "date": "2026-12-14",
+   "time": "11:15",
+   "url": "https://www.schuur.nl/film/the-debut"
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "Time and Water",
+   "info": "Sara Dosa · Zaal 5",
+   "date": "2026-12-14",
+   "time": "11:15",
+   "url": "https://filmkoepel.nl/tickets/210308",
+   "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "11:20",
+   "url": "https://www.filmladder.nl/kaartjes/1229833508"
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "Paper Tiger",
+   "info": "James Gray · Zaal 6",
+   "date": "2026-12-14",
+   "time": "11:30",
+   "url": "https://filmkoepel.nl/tickets/210345",
+   "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Cat in the Hat (OV)",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "11:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833497"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Victorian Psycho",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "11:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833474"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "How to Rob a Bank",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "11:50",
+   "url": "https://www.filmladder.nl/kaartjes/1229833429"
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "Forêt ivre",
+   "info": "Manon Coubia · Zaal 3",
+   "date": "2026-12-14",
+   "time": "12:00",
+   "url": "https://filmkoepel.nl/tickets/210234",
+   "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "I Play Rocky",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "12:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833550"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "info": "2D",
+   "date": "2026-12-14",
+   "time": "13:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833366"
+  },
+  {
+   "venue": "Schuur",
+   "kind": "film",
+   "title": "Time and Water",
+   "info": "documentaire · Sara Dosa",
+   "date": "2026-12-14",
+   "time": "13:00",
+   "url": "https://www.schuur.nl/film/time-and-water"
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "Wild Horse Nine",
+   "info": "Martin McDonagh · Zaal 2",
+   "date": "2026-12-14",
+   "time": "13:00",
+   "url": "https://filmkoepel.nl/tickets/210206",
+   "soldOut": false
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "Behemoth!",
+   "info": "Tony Gilroy · Zaal 4",
+   "date": "2026-12-14",
+   "time": "13:15",
+   "url": "https://filmkoepel.nl/tickets/210273",
+   "soldOut": false
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "Violette",
+   "info": "Jean-Pierre Jeunet · Zaal 5",
+   "date": "2026-12-14",
+   "time": "13:15",
+   "url": "https://filmkoepel.nl/tickets/210315",
+   "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Cat in the Hat (OV)",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "13:20",
+   "url": "https://www.filmladder.nl/kaartjes/1229833498"
+  },
+  {
+   "venue": "Schuur",
+   "kind": "film",
+   "title": "Fjord",
+   "info": "film · Christian Mungiu",
+   "date": "2026-12-14",
+   "time": "13:25",
+   "url": "https://www.schuur.nl/film/fjord"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Laatbloeier",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "13:40",
+   "url": "https://www.filmladder.nl/kaartjes/1229833436"
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "Fatherland",
+   "info": "Pawel Pawlikowski · Zaal 1",
+   "date": "2026-12-14",
+   "time": "13:45",
+   "url": "https://filmkoepel.nl/tickets/210179",
+   "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Wen Er Maar Aan",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "13:50",
+   "url": "https://www.filmladder.nl/kaartjes/1229833530"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Ebenezer",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "14:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833400"
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "The Cycle of Love",
+   "info": "Orlando von Einsiedel · Zaal 6",
+   "date": "2026-12-14",
+   "time": "14:00",
+   "url": "https://filmkoepel.nl/tickets/210352",
+   "soldOut": false
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "A Little Gray Wolf Will Come",
+   "info": "Zhanna Agalakova · Zaal 3",
+   "date": "2026-12-14",
+   "time": "14:15",
+   "url": "https://filmkoepel.nl/tickets/210241",
+   "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Meet the Parents: Focker-In-Law",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "14:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833336"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Debut",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "14:40",
+   "url": "https://www.filmladder.nl/kaartjes/1229833521"
+  },
+  {
+   "venue": "Schuur",
+   "kind": "film",
+   "title": "Fatherland",
+   "info": "film · Pawel Pawlikowski",
+   "date": "2026-12-14",
+   "time": "15:00",
+   "url": "https://www.schuur.nl/film/fatherland"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Disney’s Hexed (NL)",
+   "info": "Disney's Hexed (NL) 2D",
+   "date": "2026-12-14",
+   "time": "15:20",
+   "url": "https://www.filmladder.nl/kaartjes/1229833489"
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "Minotaur",
+   "info": "Andrey Zvyagintsev · Zaal 2",
+   "date": "2026-12-14",
+   "time": "15:30",
+   "url": "https://filmkoepel.nl/tickets/210215",
+   "soldOut": false
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "Fjord",
+   "info": "Christian Mungiu · Zaal 1",
+   "date": "2026-12-14",
+   "time": "15:45",
+   "url": "https://filmkoepel.nl/tickets/210185",
+   "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Skeer",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "15:50",
+   "url": "https://www.filmladder.nl/kaartjes/1229833450"
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "The Debut",
+   "info": "Jesse Eisenberg · Zaal 4",
+   "date": "2026-12-14",
+   "time": "16:00",
+   "url": "https://filmkoepel.nl/tickets/210280",
+   "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "info": "2D",
+   "date": "2026-12-14",
+   "time": "16:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833367"
+  },
+  {
+   "venue": "Schuur",
+   "kind": "podium",
+   "title": "Uurtje in het Schuurtje",
+   "info": "caféprogramma",
+   "date": "2026-12-14",
+   "time": "16:00",
+   "url": "https://www.schuur.nl/cafe/uurtje-in-het-schuurtje"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Laatbloeier",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "16:10",
+   "url": "https://www.filmladder.nl/kaartjes/1229833437"
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "Amélie",
+   "info": "Jean-Pierre Jeunet · Zaal 6",
+   "date": "2026-12-14",
+   "time": "16:15",
+   "url": "https://filmkoepel.nl/tickets/210366",
+   "soldOut": false
+  },
+  {
+   "venue": "Schuur",
+   "kind": "film",
+   "title": "Minotaur",
+   "info": "film · Andrey Zvyagintsev",
+   "date": "2026-12-14",
+   "time": "16:15",
+   "url": "https://www.schuur.nl/film/minotaur"
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "The Only Living Pickpocket in New York",
+   "info": "Noah Segan · Zaal 5",
+   "date": "2026-12-14",
+   "time": "16:15",
+   "url": "https://filmkoepel.nl/tickets/210322",
+   "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Disney’s Hexed (OV)",
+   "info": "Disney's Hexed (OV) 2D",
+   "date": "2026-12-14",
+   "time": "16:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833537"
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "Laatbloeier",
+   "info": "Jelle de Jonge · Zaal 3",
+   "date": "2026-12-14",
+   "time": "16:30",
+   "url": "https://filmkoepel.nl/tickets/210301",
+   "soldOut": false
+  },
+  {
+   "venue": "Schuur",
+   "kind": "film",
+   "title": "A Little Gray Wolf Will Come",
+   "info": "documentaire · Zhanna Agalakova",
+   "date": "2026-12-14",
+   "time": "16:45",
+   "url": "https://www.schuur.nl/film/a-little-gray-wolf-will-come"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Victorian Psycho",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "17:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833475"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Ebenezer",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "17:10",
+   "url": "https://www.filmladder.nl/kaartjes/1229833401"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Meet the Parents: Focker-In-Law",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "17:50",
+   "url": "https://www.filmladder.nl/kaartjes/1229833337"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "info": "2D",
+   "date": "2026-12-14",
+   "time": "18:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229833368"
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "The Debut",
+   "info": "Jesse Eisenberg · Zaal 4",
+   "date": "2026-12-14",
+   "time": "18:30",
+   "url": "https://filmkoepel.nl/tickets/210287",
+   "soldOut": false
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "The Only Living Pickpocket in New York",
+   "info": "Noah Segan · Zaal 5",
+   "date": "2026-12-14",
+   "time": "18:30",
+   "url": "https://filmkoepel.nl/tickets/210330",
+   "soldOut": false
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "Wild Horse Nine",
+   "info": "Martin McDonagh · Zaal 2",
+   "date": "2026-12-14",
+   "time": "18:30",
+   "url": "https://filmkoepel.nl/tickets/210229",
+   "soldOut": false
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "A Little Gray Wolf Will Come",
+   "info": "Zhanna Agalakova · Zaal 3",
+   "date": "2026-12-14",
+   "time": "18:45",
+   "url": "https://filmkoepel.nl/tickets/210249",
+   "soldOut": false
+  },
+  {
+   "venue": "Schuur",
+   "kind": "film",
+   "title": "The Debut",
+   "info": "film · Jesse Eisenberg",
+   "date": "2026-12-14",
+   "time": "18:45",
+   "url": "https://www.schuur.nl/film/the-debut"
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "Fatherland",
+   "info": "Pawel Pawlikowski · Zaal 1",
+   "date": "2026-12-14",
+   "time": "18:50",
+   "url": "https://filmkoepel.nl/tickets/210190",
+   "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Coward",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "19:00",
+   "url": "https://www.filmladder.nl/kaartjes/1229184230"
+  },
+  {
+   "venue": "Schuur",
+   "kind": "film",
+   "title": "Persona",
+   "info": "klassieker · Ingmar Bergman",
+   "date": "2026-12-14",
+   "time": "19:00",
+   "url": "https://www.schuur.nl/film/persona"
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "The Cycle of Love",
+   "info": "Orlando von Einsiedel · Zaal 6",
+   "date": "2026-12-14",
+   "time": "19:00",
+   "url": "https://filmkoepel.nl/tickets/210359",
+   "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Debut",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "19:10",
+   "url": "https://www.filmladder.nl/kaartjes/1229833522"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Skeer",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "19:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833451"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "info": "2D",
+   "date": "2026-12-14",
+   "time": "19:50",
+   "url": "https://www.filmladder.nl/kaartjes/1229833369"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Ebenezer",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "20:20",
+   "url": "https://www.filmladder.nl/kaartjes/1229833402"
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "Violette",
+   "info": "Jean-Pierre Jeunet · Zaal 5",
+   "date": "2026-12-14",
+   "time": "20:30",
+   "url": "https://filmkoepel.nl/tickets/210337",
+   "soldOut": false
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "Fjord",
+   "info": "Christian Mungiu · Zaal 1",
+   "date": "2026-12-14",
+   "time": "20:45",
+   "url": "https://filmkoepel.nl/tickets/210196",
+   "soldOut": false
+  },
+  {
+   "venue": "Schuur",
+   "kind": "film",
+   "title": "Fjord",
+   "info": "film · Christian Mungiu",
+   "date": "2026-12-14",
+   "time": "20:45",
+   "url": "https://www.schuur.nl/film/fjord"
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "Fleabag",
+   "info": "Vicky Jones · Zaal 3",
+   "date": "2026-12-14",
+   "time": "20:45",
+   "url": "https://filmkoepel.nl/tickets/210257",
+   "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Meet the Parents: Focker-In-Law",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "20:45",
+   "url": "https://www.filmladder.nl/kaartjes/1229833338"
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "Behemoth!",
+   "info": "Tony Gilroy · Zaal 4",
+   "date": "2026-12-14",
+   "time": "21:00",
+   "url": "https://filmkoepel.nl/tickets/210294",
+   "soldOut": false
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "Minotaur",
+   "info": "Andrey Zvyagintsev · Zaal 2",
+   "date": "2026-12-14",
+   "time": "21:00",
+   "url": "https://filmkoepel.nl/tickets/210222",
+   "soldOut": false
+  },
+  {
+   "venue": "Schuur",
+   "kind": "film",
+   "title": "The Diary of a Chambermaid",
+   "info": "film · Radu Jude",
+   "date": "2026-12-14",
+   "time": "21:00",
+   "url": "https://www.schuur.nl/film/the-diary-of-a-chambermaid"
+  },
+  {
+   "venue": "Filmkoepel",
+   "kind": "film",
+   "title": "Paper Tiger",
+   "info": "James Gray · Zaal 6",
+   "date": "2026-12-14",
+   "time": "21:15",
+   "url": "https://filmkoepel.nl/tickets/210373",
+   "soldOut": false
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Wild Horse Nine",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "21:30",
+   "url": "https://www.filmladder.nl/kaartjes/1229833463"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "How to Rob a Bank",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "21:40",
+   "url": "https://www.filmladder.nl/kaartjes/1229833430"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Violent Night 2",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "21:45",
+   "url": "https://www.filmladder.nl/kaartjes/1229833414"
+  },
+  {
+   "venue": "Pathé",
+   "kind": "film",
+   "title": "Victorian Psycho",
+   "info": "",
+   "date": "2026-12-14",
+   "time": "21:50",
+   "url": "https://www.filmladder.nl/kaartjes/1229833476"
   }
  ]
 }
