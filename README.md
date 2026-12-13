@@ -5,7 +5,7 @@ Pepijns Claude omgeving
 
 | App | Bestand | Live |
 | --- | --- | --- |
-| Uit in Haarlem, uitagenda voor de komende week | `uitagenda/` | [openen](https://pborgwat.github.io/Claude-hub/uitagenda/) |
+| Uit in Haarlem, verhuisd naar culturelogd (levert nog de agenda) | `uitagenda/` | [culturelogd.nl](https://culturelogd.nl/) |
 | Floorijn, tegoedmeter voor Floor | `floorijn.html` ([setup](floorijn-setup.md)) | [openen](https://pborgwat.github.io/Claude-hub/floorijn.html) |
 | AI conversation tracker | `ai-tracker.html` | [openen](https://pborgwat.github.io/Claude-hub/ai-tracker.html) |
 | The Office US quiz | `office-us-quiz.html` | [openen](https://pborgwat.github.io/Claude-hub/office-us-quiz.html) |
@@ -15,10 +15,8 @@ Pepijns Claude omgeving
 
 ## Uit in Haarlem
 
-Web app (op je telefoon te installeren via *Zet op beginscherm*) met het programma van vandaag en de 6 dagen daarna:
-podium (Schuur theater, Phil, Patronaat) en film (Filmkoepel, Schuur, en Pathé Haarlem via een schakelaar).
-Films overdag zijn ingeklapt, elke zaal heeft een eigen kleur en elke regel een deelknop.
-De Stadsschouwburg en Theater De Liefde blokkeren automatisch ophalen, daarvoor staan directe links in de app.
+De app is verhuisd naar [culturelogd.nl](https://culturelogd.nl/); `uitagenda/index.html` stuurt daar automatisch naartoe.
+De agenda wordt hier nog wel bijgehouden, want culturelogd leest `uitagenda/events.json`.
 
 - `scripts/uitagenda-scrape.mjs` haalt de agenda's op en schrijft `uitagenda/events.json`.
   Pathé blokkeert automatisch ophalen, dat programma komt via Filmladder.
