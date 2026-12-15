@@ -9,7 +9,7 @@
 <meta http-equiv="refresh" content="0; url=https://culturelogd.nl/">
 <script>
   // De app is verhuisd: oude offline-opslag opruimen en direct doorsturen.
-  // events.json in deze map blijft bestaan, culturelogd haalt de agenda daar op.
+  // Het programma wordt sinds 15 december 2026 opgehaald in de culturelogd-repo (data/events.json daar).
   if ('serviceWorker' in navigator) {
     navigator.serviceWorker.getRegistrations().then((regs) => regs.forEach((r) => r.unregister())).catch(() => {});
   }

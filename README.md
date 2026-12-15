@@ -18,7 +18,8 @@ Pepijns Claude omgeving
 De app is verhuisd naar [culturelogd.nl](https://culturelogd.nl/); `uitagenda/index.html` stuurt daar automatisch naartoe.
 De agenda wordt hier nog wel bijgehouden, want culturelogd leest `uitagenda/events.json`.
 
-- `scripts/uitagenda-scrape.mjs` haalt de agenda's op en schrijft `uitagenda/events.json`.
+- **Verhuisd:** de app stuurt door naar https://culturelogd.nl en het programma wordt sinds 15 december 2026 opgehaald in de repo `culturelogd`. De taak hieronder staat uit.
+- `scripts/uitagenda-scrape.mjs` haalde de agenda's op en schreef `uitagenda/events.json`.
   Pathé blokkeert automatisch ophalen, dat programma komt via Filmladder.
 - `.github/workflows/uitagenda.yml` draait dat elke 3 uur (en handmatig via *Actions > Run workflow*).
 - Lokaal testen: `node scripts/uitagenda-scrape.mjs`

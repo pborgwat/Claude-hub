@@ -1,9 +1,9 @@
 name: Uitagenda Haarlem bijwerken
 
+# Uitgezet op 15 december 2026: het programma wordt nu opgehaald in de culturelogd-repo
+# (scripts/uitagenda-scrape.mjs en .github/workflows/uitagenda.yml daar) en staat op https://culturelogd.nl/data/events.json.
+# Alleen nog met de hand te starten.
 on:
-  schedule:
-    # Elke 3 uur tussen ca. 06:00 en 24:00 Nederlandse tijd (tijden in UTC)
-    - cron: '17 4-22/3 * * *'
   workflow_dispatch:
 
 permissions:
